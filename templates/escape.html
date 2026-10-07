@@ -24,12 +24,61 @@
             <h1><img src="static/python_logo.svg" id="python-logo"> Python Escape Room</h1>
         </header>
 
-        <div id="load_rooms" class="card">
-            <div id="rooms">
-                <p>Welche Räume möchtest du laden?</p>
-            </div>
-            <button id="load" class="btn btn-primary"><i class="fa-solid fa-play"></i> Starten</button>
+    <div id="load_rooms" class="card">
+        <h2><i class="fa-solid fa-box-open"></i> Der Keller meines Urgroßvaters</h2>
+        <div class="story-part">
+            <p class="story-intro">
+                Beim Aufräumen des Kellers meines verstorbenen Urgroßvaters stoße ich auf mehrere merkwürdige Geräte. 
+                Zwischen alten Werkzeugen, verstaubten Kisten und vergilbten Fotografien entdecke ich Messinstrumente, lose Kabel, Lochkarten und ein schweres Zahlenschloss.
+            </p>
+            <img src="static/room0/room0a.png" style="width: 50%; height: 50%" id="room0 a">
+            <p>
+            <button type="button" class="story-next btn btn-primary">Weiter</button>    
+            </p>
         </div>
+        
+        <div class="story-part" style="display: none;">
+            <p class="story-intro">
+                In einer Ecke steht eine große, metallene Maschine, die beinahe die gesamte Wand einnimmt. 
+                Unzählige Leitungen führen zu ihr, und an ihrer Seite befindet sich eine auffällige Hebelsteuerung. 
+                Was hat mein Urgroßvater gebaut – und wie lässt sich die Maschine aktivieren?
+            </p>
+            <img src="static/room0/room0b.png" id="room0b">
+            <p>
+            <button type="button" class="story-next btn btn-primary">Weiter</button>    
+            </p>
+        </div>
+
+        <div class="story-part" style="display: none;">
+            <p class="story-intro">
+                Natürlich weckt diese Warnung sofort meine Neugier. Gemeinsam mit den anderen untersuche ich die Maschine genauer. 
+                Ich versuche herauszufinden, wofür die einzelnen Geräte gedacht sind und warum mein Urgroßvater sie in seinem Keller versteckt hat. 
+                Dabei stoße ich auf einen Hebel, der scheinbar mit der Energieversorgung der Maschine verbunden ist. 
+                Durch eine unachtsame Bewegung wird er umgelegt.
+                Zunächst geschieht nichts. Dann beginnt die Maschine plötzlich zu vibrieren. 
+                Ein tiefes Brummen erfüllt den Keller, die Kabel leuchten auf und die alten Messinstrumente schlagen gleichzeitig aus. 
+                In der Mitte der Maschine öffnet sich ein heller Lichtkern. Noch bevor ich reagieren kann, wird der gesamte Raum von gleißendem Licht erfüllt.
+                Für einen kurzen Moment habe ich das Gefühl, den Boden unter den Füßen zu verlieren. 
+                Dann wird alles um mich herum verschwommen. Ich sehe Bilder, die wie Erinnerungen an mir vorbeiziehen: fremde Landschaften, alte Gebäude, Menschen in längst vergangenen Kleidern und immer wieder das Gesicht meines Urgroßvaters.
+
+            </p>
+            <img src="static/room0/room0c.png" id="room0c">
+        </div>
+
+        <div id="rooms">
+            <p>Welche Räume möchtest du untersuchen?</p>
+        </div>
+
+        <div class="start-actions">
+            <button id="load" class="btn btn-primary" type="button">
+                <i class="fa-solid fa-play"></i> Erkunden
+            </button>
+
+            <button id="btn_exit" class="btn btn-secondary" type="button">
+                <i class="fa-solid fa-door-open"></i> Verlassen
+            </button>
+        </div>
+    </div>
 
         <div id="game">
             <div id="levelinfo" class="info level-bar">
@@ -37,8 +86,23 @@
                 <span><i class="fa-solid fa-user-pen"></i> Von: <strong id="author"></strong></span>
                 <span><i class="fa-solid fa-layer-group"></i> Level <strong id="level"></strong> von <strong id="levels"></strong></span>
             </div>
-
+            
+            <div class="story-part" style="display: none;">
+                <p class="story-intro">
+                
+                </p>
+            <img src="static/room0/room0c.png" id="room0c">
+        </div>
+        
             <div id="play">
+                <section id="story-container" class="section-card">
+                    <h2><i class="fa-solid fa-bullseye"></i> Story</h2>
+                    <div id="story-text" class="info nobullets task-box"">
+                        <ul id="story-text" class="info nobullets task-box"></ul>
+                        <li>Lade Geschichte...</li>
+                    </div>
+                </section>
+
                 <section id="task" class="section-card">
                     <h2><i class="fa-solid fa-bullseye"></i> Deine Aufgabe</h2>
                     <div>
@@ -47,7 +111,7 @@
                         </ul>
                     </div>
                     <button id="btn_hint" class="btn btn-warning">
-                        <i class="fa-solid fa-lightbulb"></i> Zeige mir einen Hinweis!
+                        <i class="fa-solid fa-lightbulb"></i> Durch such das Notizbuch deines Urgroßvater!
                     </button>
                     <ul id="hints" class="info nobullets hint-box"></ul>
                 </section>

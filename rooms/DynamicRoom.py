@@ -24,10 +24,13 @@ class DynamicRoom(EscapeRoom):
         task_messages = [
             "Level 1"
         ]
+        story_messages = [
+           "<p>Du betrittst das alte Arbeitszimmer deines Urgroßvaters.</p>"
+        ]
         hints = [
             "Nichts"
         ]
-        return {"task_messages": task_messages, "hints": hints, "solution_function": self.double_solution, "data": secret}
+        return {"task_messages": task_messages, "hints": hints, "solution_function": self.double_solution, "data": secret, "story_messages": story_messages}
 
     def create_level2(self):
         print("Level 2 created")
