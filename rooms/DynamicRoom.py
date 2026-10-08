@@ -1,7 +1,7 @@
 import random
 import string
 from EscapeRoom import EscapeRoom
-
+from functions.lochkarte import erstelle_lochkarte
 
 class DynamicRoom(EscapeRoom):
 
@@ -13,16 +13,20 @@ class DynamicRoom(EscapeRoom):
         #self.add_level(self.create_level3())
 
         self.add_level(self.create_level1)
-        self.add_level(self.create_level2)
-        self.add_level(self.create_level3)
 
     ### LEVELS ###
 
     def create_level1(self):
         print("Level 1 created")
+        erstelle_lochkarte("Level 1 created")
+
         secret = "hallo"
         task_messages = [
-            "Level 1"
+            """
+            Du findest eine Lochkarte mit einer Notiz
+            <img src="static/lochkarten_raetsel.png" id="story-img">
+            """
+
         ]
         story_messages = [ 
             """
@@ -38,31 +42,15 @@ class DynamicRoom(EscapeRoom):
             """
         ]
         hints = [
-            "Nichts"
+            'Path static/lochkarten_raetsel.png'
+            '<img src="static/lochkarten_notizzettel.png" id="hint-img">',
+            'Lies jede Spalte von oben nach unten.',
+            'Loch = 1, kein Loch = 0.',
+            
+            
         ]
         return {"task_messages": task_messages, "hints": hints, "solution_function": self.double_solution, "data": secret, "story_messages": story_messages}
 
-    def create_level2(self):
-        print("Level 2 created")
-        last_solution = self.get_last_solution()
-        task_messages = [
-            "Level 2"
-        ]
-        hints = [
-            "Nichts"
-        ]
-        return {"task_messages": task_messages, "hints": hints, "solution_function": self.double_solution, "data": last_solution}
-
-    def create_level3(self):
-        print("Level 3 created")
-        last_solution = self.get_last_solution()
-        task_messages = [
-            "Level 3"
-        ]
-        hints = [
-            "Nichts"
-        ]
-        return {"task_messages": task_messages, "hints": hints, "solution_function": self.double_solution, "data": last_solution}
 
     ### SOLUTIONS ###
 
