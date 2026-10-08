@@ -25,9 +25,17 @@ class DynamicRoom(EscapeRoom):
             "Level 1"
         ]
         story_messages = [ 
-            '<p>Als das Licht erlischt, finde ich mich in einer völlig anderen Umgebung wieder. Der Keller ist verschwunden. Stattdessen stehe ich in einer alten Werkstatt. Überall liegen Pläne, Werkzeuge und Bauteile herum. Durch die Fenster fällt das Licht eines sonnigen Tages, und auf einem Kalender entdecke ich das Datum: 1924..</p>',
-            '<img src="static/room1/room1a.png"  style="width: 50%; height: 50%" id="room0b">'
-           
+            """
+            <div class="story-part">
+                <p class="story-intro">
+                    Als das Licht erlischt, finde ich mich in einer völlig anderen Umgebung wieder.
+                    Der Keller ist verschwunden. Stattdessen stehe ich in einer alten Werkstatt.
+                    Überall liegen Pläne, Werkzeuge und Bauteile herum. Durch die Fenster fällt
+                    das Licht eines sonnigen Tages, und auf einem Kalender entdecke ich das Datum: 1924.
+                </p>
+                <img src="static/room1/room1a.png" id="story-img">
+            </div>
+            """
         ]
         hints = [
             "Nichts"

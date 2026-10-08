@@ -82,6 +82,7 @@ h2 i {
     font-size: 1.1rem;
 }
 
+/* --- Story text an Image Layout --- */
 .story-part {
     /*display: flex;*/
     font-family: Georgia, "Times New Roman", serif;
@@ -99,7 +100,6 @@ h2 i {
     
 }
 
-
 .story-intro {
     max-width: calc(100% - 40px);
     margin: 14px 0;
@@ -110,13 +110,14 @@ h2 i {
     
 }
 
-/*img {
+#story-img  {
   display: block;
-  width: 50%;
-  height: auto;
+  align-items: center;
+  width: calc(80% - 40px);
+  height: calc(80% - 40px);
   margin: 0 auto;
 }
-*/
+
 /* --- Level Info Bar --- */
 #levelinfo.level-bar {
     display: flex;
