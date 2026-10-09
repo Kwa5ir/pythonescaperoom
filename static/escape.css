@@ -19,7 +19,7 @@
 }
 
 body {
-    font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    font-family: Georgia, "Times New Roman", serif;
     background-color: var(--wood);
     color: #1f2937;
     line-height: 1.6;
@@ -213,7 +213,7 @@ input.room {
 }
 
 code {
-    font-family: 'Fira Code', monospace;
+    font-family: Georgia, "Times New Roman", serif;
     background-color: #f1f5f9;
     color: #0f172a;
     padding: 2px 6px;
