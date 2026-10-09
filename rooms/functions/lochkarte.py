@@ -64,7 +64,7 @@ def erstelle_lochkarte(text, output="static/lochkarten_raetsel.png", cols=80):
         font=text_font,
     )
 
-    # Gewichte links neben den Lochreihen
+    # Werte links neben den Lochreihen
     for row, weight in enumerate(weights):
         y = grid_y + row * (cell_h + row_gap)
         draw.text((grid_x - 48, y + 10), str(weight), fill="#493e2b", font=small_font)

@@ -56,6 +56,9 @@ function register_clickhandler() {
     });
 }
 
+function leave_game() {
+    window.location.href = "/";
+}
 
 
 function load_rooms() {
@@ -159,7 +162,7 @@ function end_game() {
     $("#play").hide();
     $("#task-description").empty();
     $("#story-description").empty();
-    $("#end_game_message").html("Du hast " + level_counter + " Level gemeistert und " + hint_counter + " Tipp(s) benötigt.<br><a href='/'>Ein neues Spiel starten</a>")
+    $("#end_game_message").html("Du hast " + level_counter + " Level gemeistert und " + hint_counter + ' Tipp(s) benötigt.<br><a href="/"><button type="button" class="start-button btn btn-primary">Ein neues Spiel starten</button></a>')
     $("#end").show();
     notify("Das Spiel ist zu Ende.")
 }

@@ -8,6 +8,8 @@
     --rust: #754632;
     --button: #526044;
     --button-hover: #6e805d;
+    --button_sec: #858a80;
+    --button_sec-hover: #6e805d;
 }
 
 * {
@@ -82,7 +84,41 @@ h2 i {
     color: rgb(20, 126, 197);
     font-size: 1.1rem;
 }
+/* --- Start Page --- */
 
+#start-frame {
+    max-width: 60%;
+    width: calc(100% - 40px);
+    margin: 25px auto 5px;
+    background-color: var(--paper);
+    border-radius: 16px;
+    box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.05), 0 8px 10px -6px rgba(0, 0, 0, 0.05);
+    border: 1px solid var(--brass);
+    overflow: hidden;
+}
+
+.start-actions {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+    margin: 0 auto 30px;
+}
+
+.start-button {
+    display: inline-flex;
+}
+
+#start-cover  {
+    display: block;
+    align-items: center;
+    width: calc(50% - 40px);
+    height: calc(50% - 40px);
+    margin: 24px auto;
+    padding: 12px 0;
+    
+
+}
 /* --- Story text an Image Layout --- */
 .story-part {
     /*display: flex;*/
@@ -112,11 +148,13 @@ h2 i {
 }
 
 #story-img  {
-  display: block;
-  align-items: center;
-  width: calc(80% - 40px);
-  height: calc(80% - 40px);
-  margin: 0 auto;
+    display: block;
+    align-items: center;
+    width: calc(80% - 40px);
+    height: calc(80% - 40px);
+    margin: 0 auto;
+    padding: 12px 0;
+    
 }
 
 /* --- Level Info Bar --- */
@@ -196,6 +234,7 @@ code {
     border: none;
     cursor: pointer;
     transition: all 0.2s ease-in-out;
+    
 }
 
 .btn-primary {
@@ -205,6 +244,17 @@ code {
 
 .btn-primary:hover {
     background-color: var(--button-hover);
+    box-shadow: 0 4px 12px rgba(37, 99, 235, 0.25);
+    transform: translateY(-1px);
+}
+
+.btn-secondary {
+    background-color: var(--button_sec);
+    color: #fff8e9;
+}
+
+.btn-secondary:hover {
+    background-color: var(--button_sec-hover);
     box-shadow: 0 4px 12px rgba(37, 99, 235, 0.25);
     transform: translateY(-1px);
 }
@@ -220,6 +270,10 @@ code {
     background-color: #fde68a;
     color: #78350f;
     transform: translateY(-1px);
+}
+
+.button-center {
+    text-align: center;
 }
 
 /* --- Hints --- */
@@ -324,7 +378,8 @@ position: fixed;
 }
 
 #load {
-    margin-top: 18px;
+    /*margin-top: 18px;*/
+    margin-top: 0;
 }
 
 /* --- Footnote --- */

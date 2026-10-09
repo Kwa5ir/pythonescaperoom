@@ -11,6 +11,11 @@ game = EscapeRoomGame()
 
 @app.route('/')
 def index():
+    return render_template('intro.html')
+
+
+@app.route('/start')
+def start():
     game.reset()
     return render_template('escape.html')
 
