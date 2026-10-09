@@ -76,7 +76,7 @@ And they must have an ``init`` method with the following code:
 		
 Every level needs to return the following data structure:
 
- 	return {"task_messages": task_messages, "hints": hints, "solution_function": self.first_letters, "data": secret", story_messages": story_messages}
+ 	return {"task_messages": task_messages, "hints": hints, "solution_function": self.first_letters, "data": secret, "story_messages": story_messages}
 
 * task_messages: description of the task the user has to work on; can consist of several steps
 * hints: the user can request help messages that point him towards the correct solution (hints are revealed one after another upon mouse click)
