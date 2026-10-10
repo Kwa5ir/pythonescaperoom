@@ -76,7 +76,7 @@ And they must have an ``init`` method with the following code:
 		
 Every level needs to return the following data structure:
 
- 	return {"task_messages": task_messages, "hints": hints, "solution_function": self.first_letters, "data": secret}
+ 	return {"task_messages": task_messages, "hints": hints, "solution_function": self.first_letters, "data": secret, "story_messages": story_messages}
 
 * task_messages: description of the task the user has to work on; can consist of several steps
 * hints: the user can request help messages that point him towards the correct solution (hints are revealed one after another upon mouse click)
@@ -86,7 +86,24 @@ Every level needs to return the following data structure:
     * i.e. if the user has to decode a secret, this is the secret that the user should work on
     * e.g. if the user shall extract the first letter of each word within a sentence, then the sentence is the data that the user should work on
     * It makes sense to create these secrets dynamically so that the solution changes every time we run the game.
+* story_messages: The Story to enricht the escape room
 * When running the game, the framework will call the method defined as solution_function and pass data as first argument, i.e. self.first_letters(secret)
+
+```
+    def create_level1(self):
+        print("Level 1 created")
+        secret = "hallo"
+        task_messages = [
+            "Level 1"
+        ]
+        story_messages = [
+           "<p>Du betrittst das alte Arbeitszimmer deines Urgroßvaters.</p>"
+        ]
+        hints = [
+            "Nichts"
+        ]
+        return {"task_messages": task_messages, "hints": hints, "solution_function": self.double_solution, "data": secret, "story_messages": story_messages}
+```
 
 Have a look at the existing classes as a reference.
 

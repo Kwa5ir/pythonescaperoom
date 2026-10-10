@@ -1,4 +1,5 @@
 $(function () {
+    $(".story-part").hide().first().show();
     register_clickhandler();
     load_rooms();
     //$("#message").hide();
@@ -12,6 +13,13 @@ var level_counter = 0;
 var hint_counter = 0;
 
 function register_clickhandler() {
+    $(".story-next").click(function () {
+        const currentPart = $(this).closest(".story-part");
+        const nextPart = currentPart.next(".story-part");
+
+        currentPart.hide();
+        nextPart.show();
+    });
     $("#btn_submit").click(function () {
         upload();
     });
@@ -43,7 +51,15 @@ function register_clickhandler() {
             });
         });
     });
+    $("#btn_exit").click(function () {
+        leave_game();
+    });
 }
+
+function leave_game() {
+    window.location.href = "/";
+}
+
 
 function load_rooms() {
     $.get("/rooms/available", function (data) {
@@ -129,10 +145,14 @@ function show_room_data(data) {
 function show_level(data) {
     $("#level").text(level + 1);
     $("#task-description").empty();
+    $("#story-text").empty();
     $("#hints").empty().hide();
 
     data.tasks.forEach(function (item, index) {
         $("#task-description").append("<li>" + item + "</li>")
+    });
+    data.story_messages.forEach(function (item, index) {
+        $("#story-text").append("<li>" + item + "</li>")
     });
 
     hints = data.hints;
@@ -141,7 +161,8 @@ function show_level(data) {
 function end_game() {
     $("#play").hide();
     $("#task-description").empty();
-    $("#end_game_message").html("Du hast " + level_counter + " Level gemeistert und " + hint_counter + " Tipp(s) benötigt.<br><a href='/'>Ein neues Spiel starten</a>")
+    $("#story-description").empty();
+    $("#end_game_message").html("Du hast " + level_counter + " Level gemeistert und " + hint_counter + ' Tipp(s) benötigt.<br><a href="/"><button type="button" class="start-button btn btn-primary">Ein neues Spiel starten</button></a>')
     $("#end").show();
     notify("Das Spiel ist zu Ende.")
 }
