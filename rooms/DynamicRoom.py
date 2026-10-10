@@ -1,7 +1,7 @@
 import random
 import string
 from EscapeRoom import EscapeRoom
-
+from functions.lochkarte import erstelle_lochkarte
 
 class DynamicRoom(EscapeRoom):
 
@@ -13,43 +13,44 @@ class DynamicRoom(EscapeRoom):
         #self.add_level(self.create_level3())
 
         self.add_level(self.create_level1)
-        self.add_level(self.create_level2)
-        self.add_level(self.create_level3)
 
     ### LEVELS ###
 
     def create_level1(self):
         print("Level 1 created")
+        erstelle_lochkarte("Level 1 created")
+
         secret = "hallo"
         task_messages = [
-            "Level 1"
-        ]
-        hints = [
-            "Nichts"
-        ]
-        return {"task_messages": task_messages, "hints": hints, "solution_function": self.double_solution, "data": secret}
+            """
+            Du findest eine Lochkarte mit einer Notiz
+            <img src="static/lochkarten_raetsel.png" id="story-img">
+            """
 
-    def create_level2(self):
-        print("Level 2 created")
-        last_solution = self.get_last_solution()
-        task_messages = [
-            "Level 2"
+        ]
+        story_messages = [ 
+            """
+            <div class="story-part">
+                <p class="story-intro">
+                    Als das Licht erlischt, finde ich mich in einer völlig anderen Umgebung wieder.
+                    Der Keller ist verschwunden. Stattdessen stehe ich in einer alten Werkstatt.
+                    Überall liegen Pläne, Werkzeuge und Bauteile herum. Durch die Fenster fällt
+                    das Licht eines sonnigen Tages, und auf einem Kalender entdecke ich das Datum: 1924.
+                </p>
+                <img src="static/room1/room1a.png" id="story-img">
+            </div>
+            """
         ]
         hints = [
-            "Nichts"
+            'Path static/lochkarten_raetsel.png'
+            '<img src="static/lochkarten_notizzettel.png" id="hint-img">',
+            'Lies jede Spalte von oben nach unten.',
+            'Loch = 1, kein Loch = 0.',
+            
+            
         ]
-        return {"task_messages": task_messages, "hints": hints, "solution_function": self.double_solution, "data": last_solution}
+        return {"task_messages": task_messages, "hints": hints, "solution_function": self.double_solution, "data": secret, "story_messages": story_messages}
 
-    def create_level3(self):
-        print("Level 3 created")
-        last_solution = self.get_last_solution()
-        task_messages = [
-            "Level 3"
-        ]
-        hints = [
-            "Nichts"
-        ]
-        return {"task_messages": task_messages, "hints": hints, "solution_function": self.double_solution, "data": last_solution}
 
     ### SOLUTIONS ###
 
