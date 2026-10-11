@@ -25,7 +25,21 @@ def create_level1():
                 Überall liegen Pläne, Werkzeuge und Bauteile herum. Durch die Fenster fällt
                 das Licht eines sonnigen Tages, und auf einem Kalender entdecke ich das Datum: 1924.
             </p>
-            <img src="static/room1/room1a.png" id="story-img">
+            <img src="static/room1/room1a.png" class="story-img">
+        
+            <p class="button-center">
+                <button type="button" class="story-next btn btn-primary">Weiter</button>    
+            </p>
+        </div>
+
+        <div class="story-part" style="display: none;">
+            <p class="story-intro">
+                Vor dir auf dem Boden liegt der zerbrochene Zeitkern
+            </p>
+            <img src="static/timecristal.png"  class="story-img">
+            <p class="button-center">
+                <button type="button" class="story-back btn btn-secondary">Zurück</button>
+            </p>
         </div>
         """
     ]
