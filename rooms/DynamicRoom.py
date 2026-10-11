@@ -38,6 +38,18 @@ class DynamicRoom(EscapeRoom):
                     das Licht eines sonnigen Tages, und auf einem Kalender entdecke ich das Datum: 1924.
                 </p>
                 <img src="static/room1/room1a.png" id="story-img">
+                
+                <p class="button-center">
+                    <button type="button" class="story-next btn btn-primary">Weiter</button>    
+                </p>
+            </div>
+        
+            <div class="story-part" style="display: none;">
+                <p class="story-intro">
+                    Vor dir auf dem Boden liegt der zerbrochene Zeitkern
+                </p>
+                <img src="static/timecristal.png"  id="story-img">
+
             </div>
             """
         ]
