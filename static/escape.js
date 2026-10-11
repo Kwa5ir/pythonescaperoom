@@ -13,12 +13,15 @@ var level_counter = 0;
 var hint_counter = 0;
 
 function register_clickhandler() {
-    $(".story-next").click(function () {
-        const currentPart = $(this).closest(".story-part");
-        const nextPart = currentPart.next(".story-part");
 
+    $(document).on("click", ".story-next", function () {
+    const currentPart = $(this).closest(".story-part");
+    const nextPart = currentPart.next(".story-part");
+
+    if (nextPart.length) {
         currentPart.hide();
         nextPart.show();
+    }
     });
     $("#btn_submit").click(function () {
         upload();
@@ -147,13 +150,15 @@ function show_level(data) {
     $("#task-description").empty();
     $("#story-text").empty();
     $("#hints").empty().hide();
-
+    // TAsk 
     data.tasks.forEach(function (item, index) {
         $("#task-description").append("<li>" + item + "</li>")
     });
-    data.story_messages.forEach(function (item, index) {
-        $("#story-text").append("<li>" + item + "</li>")
+    //Story
+    data.story_messages.forEach(function (item) {
+    $("#story-text").append(item);
     });
+
 
     hints = data.hints;
 }
