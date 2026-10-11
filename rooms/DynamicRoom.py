@@ -49,12 +49,14 @@ class DynamicRoom(EscapeRoom):
                     Vor dir auf dem Boden liegt der zerbrochene Zeitkern
                 </p>
                 <img src="static/timecristal.png"  class="story-img">
-
+                <p class="button-center">
+                    <button type="button" class="story-back btn btn-secondary">Zurück</button>
+                </p>
             </div>
             """
         ]
         hints = [
-            'Path static/lochkarten_raetsel.png'
+            'Path static/lochkarten_raetsel.png',
             '<img src="static/lochkarten_notizzettel.png" id="hint-img">',
             'Lies jede Spalte von oben nach unten.',
             'Loch = 1, kein Loch = 0.',

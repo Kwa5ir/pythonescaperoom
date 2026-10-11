@@ -23,6 +23,16 @@ function register_clickhandler() {
         nextPart.show();
     }
     });
+
+    $(document).on("click", ".story-back", function () {
+    const currentPart = $(this).closest(".story-part");
+    const previousPart = currentPart.prev(".story-part");
+
+    if (previousPart.length) {
+        currentPart.hide();
+        previousPart.show();
+    }
+    });
     $("#btn_submit").click(function () {
         upload();
     });
