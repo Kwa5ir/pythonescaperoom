@@ -28,7 +28,7 @@ class Zeitmaschine(EscapeRoom):
 
         data = zufallswerte
 
-        task_messages = [            
+        story_messages = [
             "Die Zeitmaschine zeigt das Jahr 1899. Anscheinend seid ihr ",
             "in der Werkstatt eures Urgroßvaters, damals noch ein junger Erfinder, gelandet.",
             "Auf einer Bank liegt sein aufgeschlagenes Messheft. Es handelt sich offenbar um",
@@ -36,6 +36,9 @@ class Zeitmaschine(EscapeRoom):
             "_________________________________________________________________________________________________",
             " · ".join(data),
             "_________________________________________________________________________________________________",
+            ]
+
+        task_messages = [            
             "Am Rand der letzten Seite steht eine Notiz:",
             "<b>'Die Spule läuft nur ruhig, wenn der Messwert größer als 20 und kleiner als 70 ist.",
             "Alles andere sind Störungen. Den Durchschnitt der ruhigen Werte in die Spule eingeben.'</b>", 
@@ -48,38 +51,42 @@ class Zeitmaschine(EscapeRoom):
             "Ganzzahlig teilen: // statt /"
         ]
 
-        return {"task_messages": task_messages, "hints": hints, "solution_function": self.mittel_messwert, "data":data}
+        return {"task_messages": task_messages, "hints": hints, "solution_function": self.mittel_messwert, "data": data, "story_messages": story_messages}
 
 
 
 
     def create_level3(self):
         data = [
-        "[1912-03-17] SECRET: E",
-        "[1912-03-02] INFO: Zeitspule kalibriert",
-        "[1912-03-21] SECRET: T",
-        "[1912-03-09] ERROR: SECRET-Modul nicht gefunden",
-        "[1912-03-24] SECRET: E",
-        "[1912-03-19] ERROR: Spannung zu niedrig",
-        "[1912-03-14] SECRET: Z",
-        "[1912-03-04] DEBUG: Resonanz bei 44 Hz",
-        "[1912-03-31] SECRET: N",
-        "[1912-03-01] INFO: DeLorean noch nicht verfügbar",
-        "[1912-03-27] SECRET: R",
-        "[1912-03-07] WARN: Gehäuse überhitzt",
-        "[1912-03-18] SECRET: I",
-        "[1912-03-15] DEBUG: Protokoll gesichert",
-        "[1912-03-23] SECRET: K",
-        "[1912-03-12] INFO: Messreihe abgeschlossen",
-        "[1912-03-03] DEBUG: secret: x",
+        "[17.04.1912] SECRET: E",
+        "[03.03.1912] INFO: Zeitspule kalibriert",
+        "[21.03.1912] SECRET: T",
+        "[09.03.1912] ERROR: SECRET-Modul nicht gefunden",
+        "[24.02.1912] SECRET: E",
+        "[19.02.1912] ERROR: Spannung zu niedrig",
+        "[14.02.1912] SECRET: Z",
+        "[04.03.1912] DEBUG: Resonanz bei 44 Hz",
+        "[31.05.1912] SECRET: N",
+        "[01.03.1912] INFO: DeLorean noch nicht verfügbar",
+        "[27.04.1912] SECRET: R",
+        "[07.03.1912] WARN: Gehäuse überhitzt",
+        "[18.03.1912] SECRET: I",
+        "[15.05.1912] DEBUG: Protokoll gesichert",
+        "[04.04.1912] SECRET: K",
+        "[12.02.1912] INFO: Messreihe abgeschlossen",
+        "[03.03.1912] DEBUG: secret: x",
         ]
-        task_messages = [
+        
+        story_messages = [
             "Die Zeitmaschine zeigt das Jahr 1912. Ihr befindet euch in einem verlassenen Bahnhof,",
             "welcher zu einem notdürftigen Labor umgebaut wurde.",
             "Plötzlich fängt die Zeitmaschine an, euch verschiedene Log-Einträge anzuzeigen:",
             "_________________________________________________________________________________________________",
             "<br>".join(data),
             "_________________________________________________________________________________________________",
+        ]
+        
+        task_messages = [
             "Ihr müsst die notwendigen Log-Einträge filtern um an das Lösungswort zu kommen."
         ]
 
@@ -88,7 +95,7 @@ class Zeitmaschine(EscapeRoom):
             "Achtet auf das Datum der Einträge."
         ]
 
-        return {"task_messages": task_messages, "hints": hints, "solution_function": self.found_SECRET, "data":data}
+        return {"task_messages": task_messages, "hints": hints, "solution_function": self.found_SECRET, "data": data, "story_messages": story_messages}
 
 
     def create_level6(self):
@@ -115,22 +122,29 @@ class Zeitmaschine(EscapeRoom):
 
         data = gitter
 
+        story_messages = [
+         "Platzhalter",
+        ]
+
         task_messages = ["Platzhalter"]
 
         hints = ["Platzhalter"]
         
-        return {"task_messages": task_messages, "hints": hints, "solution_function": self.finde_defekt, "data":data}
+        return {"task_messages": task_messages, "hints": hints, "solution_function": self.finde_defekt, "data": data, "story_messages": story_messages}
 
     def create_level7(self):
         data = ["friedrich_bergmann", "zeitschleife", "Forschungsnotizen", "Zeitkern", "Energiequelle", "nullzeiger", "Tachyonen", "Rückkehrprotokoll", "Familie", "energiefluss", "fluxkompensator"]
-        
-        task_messages= [
+
+        story_messages = [
         "Ihr seid nun im letzten Labor des Urgroßvaters gelandet. Die Zeitmaschine zeigt das Jahr 1977.",
         "Auf einem verdreckten Terminal stehen mehrere Begriffe:",
         "(die Dateien des Urgroßvaters sind groß- und die Systemeinträge kleingeschrieben)",
         "_________________________________________________________________________________________________",
         "<br>".join(data),
         "_________________________________________________________________________________________________",
+        ]
+        
+        task_messages= [
         "Gib die Dateinamen als Liste zurück, in der Reihenfolge, in der sie auf dem Terminal stehen.",
         "An der Seite des Terminals entdeckt ihr außerdem noch ein komisches Zeichen '>X'.",
         ]
@@ -138,7 +152,7 @@ class Zeitmaschine(EscapeRoom):
         "Der Großvater hatte euch auch früher etwas von römischen Zahlen erzählt.",
         "> = Größer als"
         ]
-        return {"task_messages": task_messages, "hints": hints, "solution_function": self.found_words, "data":data}
+        return {"task_messages": task_messages, "hints": hints, "solution_function": self.found_words, "data": data, "story_messages": story_messages}
 
   
 ### SOLUTIONS ###
@@ -155,12 +169,24 @@ class Zeitmaschine(EscapeRoom):
         return mittelwert
           
 #Level3
-    def found_words(self, data):
-        solution_words = []
-        for word in data:
-            if word[0].isupper() and len(word) > 10:
-                solution_words.append(word)
-        return solution_words
+    def found_SECRET(self, data):
+        buchstaben = {}
+        for log in data:
+            log_new = log.split("] ")
+            if log_new[1].startswith("SECRET:"):
+                log_datum = log.split("[")[1].split("]")[0]
+                datum_teile = log_datum.split(".")
+                tag = int(datum_teile[0])
+                monat = int(datum_teile[1])
+                key = tag + monat * 100
+                buchstaben[key] = log[-1]
+        ergebnis = ""
+        for monat in range(1, 13):
+            for tag in range(1,32):
+                key = tag + monat * 100
+                if key in buchstaben:
+                    ergebnis += buchstaben[key]
+        return ergebnis
     
 #Level6
     def finde_defekt(self, data):
@@ -182,19 +208,12 @@ class Zeitmaschine(EscapeRoom):
                 if zeile_doppelt and spalte_doppelt and block_doppelt:
                     return [z+1, s+1]
                 
+
 #Level7
-    def found_SECRET(self, data):
-        needed_logs = []
-        for log in data:
-            log_new = log.split("] ")
-            if log_new[1].startswith("SECRET:"):
-                needed_logs.append(log)
-        sorted_logs = sorted(needed_logs)
-        ergebnis = ""
-        for log in sorted_logs:
-            ergebnis += log[-1]
-
-        return ergebnis
-
-
+    def found_words(self, data):
+        solution_words = []
+        for word in data:
+            if word[0].isupper() and len(word) > 10:
+                solution_words.append(word)
+        return solution_words
 
