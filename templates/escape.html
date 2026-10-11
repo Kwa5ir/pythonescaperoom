@@ -26,7 +26,7 @@
         </header>
     
 
-
+<!-- Main Room -->
     <div id="load_rooms" class="card">
         <h2><i class="fa-solid fa-box-open"></i> Der Keller meines Urgroßvaters</h2>
         <div class="story-part">
@@ -49,18 +49,21 @@
             </p>
             <img src="static/room0/room0b.png"  id="story-img">
             <p class="button-center">
+            <button type="button" class="story-back btn btn-secondary">Zurück</button>
             <button type="button" class="story-next btn btn-primary">Weiter</button>    
             </p>
         </div>
 
         <div class="story-part" style="display: none;">
             <p class="story-intro">
-                Natürlich weckt diese Warnung sofort meine Neugier. Gemeinsam mit den anderen untersuche ich die Maschine genauer. 
-                Ich versuche herauszufinden, wofür die einzelnen Geräte gedacht sind und warum mein Urgroßvater sie in seinem Keller versteckt hat. 
-                Dabei stoße ich auf einen Hebel, der scheinbar mit der Energieversorgung der Maschine verbunden ist. 
-                Durch eine unachtsame Bewegung wird er umgelegt.
+                Natürlich weckt diese Warnung sofort meine Neugier. Ich beginne, die Maschine genauer zu untersuchen. 
+                Dabei versuche ich herauszufinden, wozu die einzelnen Geräte dienen und warum mein Urgroßvater sie in seinem Keller versteckt hat.
+                Schließlich stoße ich auf einen Hebel, der offenbar mit der Energieversorgung der Maschine verbunden ist. 
+                Durch eine unachtsame Bewegung lege ich ihn um.
+                
                 Zunächst geschieht nichts. Dann beginnt die Maschine plötzlich zu vibrieren. 
                 Ein tiefes Brummen erfüllt den Keller, die Kabel leuchten auf und die alten Messinstrumente schlagen gleichzeitig aus. 
+                
                 In der Mitte der Maschine öffnet sich ein heller Lichtkern. Noch bevor ich reagieren kann, wird der gesamte Raum von gleißendem Licht erfüllt.
                 Für einen kurzen Moment habe ich das Gefühl, den Boden unter den Füßen zu verlieren. 
                 Dann wird alles um mich herum verschwommen. Ich sehe Bilder, die wie Erinnerungen an mir vorbeiziehen: fremde Landschaften, alte Gebäude, Menschen in längst vergangenen Kleidern und immer wieder das Gesicht meines Urgroßvaters.
@@ -83,7 +86,7 @@
             </button>
         </div>
     </div>
-
+    <!-- Level Room -->
         <div id="game">
             <div id="levelinfo" class="info level-bar">
                 <span><i class="fa-solid fa-door-open"></i> Raum: <strong id="room"></strong></span>
@@ -101,8 +104,8 @@
             <div id="play">
                 <section id="story-container" class="section-card">
                     <h2><i class="fa-solid fa-bullseye"></i> Story</h2>
-                    <div id="story-text" class="info nobullets task-box"">
-                        <li>Lade Geschichte...</li>
+                    <div id="story-text" class="info nobullets task-box">
+                        
                     </div>
                 </section>
 
@@ -136,7 +139,7 @@
                     </form>
                 </section>
             </div>
-
+<!-- Ende und Statitics -->
             <section id="end" class="section-card">
                 <h2><i class="fa-solid fa-flag-checkered"></i> Ende</h2>
                 <div id="end_game_message" class="task-box"></div>
