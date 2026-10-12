@@ -1,7 +1,7 @@
 import random
 
 def create_level3():
-    
+    author = "Guybrush Threepwood"
     data = [
     "[17.04.1912] SECRET: E",
     "[03.03.1912] INFO: Zeitspule kalibriert",
@@ -34,13 +34,24 @@ def create_level3():
     task_messages = [
         "Ihr müsst die notwendigen Log-Einträge filtern um an das Lösungswort zu kommen."
     ]
+    status_timecore = [
+        """
+        <img src="/static/timecristal.png" id="status-img">
+        """
+    ]
 
+    status_diary = [
+        """
+        Verwischte Seiten eines Tagebuches, nichts zu lesen.
+        """
+    ]
     hints = [
         "Nicht jede Zeile erzählt die Wahrheit.",
         "Achtet auf das Datum der Einträge."
     ]
 
-    return {"task_messages": task_messages, "hints": hints, "solution_function": found_SECRET, "data": data, "story_messages": story_messages}
+
+    return {"task_messages": task_messages, "hints": hints, "solution_function": found_SECRET, "data": data, "story_messages": story_messages, "author": author, "status_timecore":status_timecore, "status_diary": status_diary }
 
 
 

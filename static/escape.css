@@ -211,6 +211,16 @@ h2 i {
     
 }
 
+#status-img  {
+    display: block;
+    align-items: center;
+    width: calc(20% - 40px);
+    height: calc(20% - 40px);
+    margin: 0 auto;
+    padding: 12px 0;
+    
+}
+
 /* --- Level Info Bar --- */
 #levelinfo.level-bar {
     display: flex;

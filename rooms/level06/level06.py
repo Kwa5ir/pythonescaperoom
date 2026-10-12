@@ -1,7 +1,7 @@
 import random
 
 def create_level6():
-    
+    author = "Guybrush Threepwood"
     gitter = [
     [3, 7, 5, 1, 9, 8, 4, 6, 2],
     [8, 1, 9, 4, 6, 2, 7, 5, 3],
@@ -30,10 +30,20 @@ def create_level6():
     ]
 
     task_messages = ["Platzhalter"]
+    status_timecore = [
+        """
+        <img src="/static/timecristal.png" id="status-img">
+        """
+    ]
 
+    status_diary = [
+        """
+        Verwischte Seiten eines Tagebuches, nichts zu lesen.
+        """
+    ]
     hints = ["Platzhalter"]
     
-    return {"task_messages": task_messages, "hints": hints, "solution_function": finde_defekt, "data": data, "story_messages": story_messages}
+    return {"task_messages": task_messages, "hints": hints, "solution_function": finde_defekt, "data": data, "story_messages": story_messages, "author": author, "status_timecore":status_timecore, "status_diary": status_diary }
 
 ### SOLUTIONS ###
 

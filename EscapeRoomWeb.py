@@ -67,7 +67,7 @@ def get_level(room_nr, level_nr):
         if callable(level):
             level = level()
             room.set_level(level_nr, level)
-        return jsonify({"tasks": level["task_messages"], "hints": level["hints"], "story_messages": level["story_messages"]})
+        return jsonify({"tasks": level["task_messages"], "hints": level["hints"], "story_messages": level["story_messages"],"author": level["author"], "status_timecore": level["status_timecore"], "status_diary": level["status_diary"]})
     else:
         # print("Invalid level.")
         abort(404)

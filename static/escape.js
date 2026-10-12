@@ -183,16 +183,26 @@ function show_level(data) {
     $("#level").text(level + 1);
     $("#task-description").empty();
     $("#story-text").empty();
+    $("#timecore").empty();
+    $("#tagebuch-content").empty();
     $("#hints").empty().hide();
+    $("#author").text(data.author);
     // TAsk 
     data.tasks.forEach(function (item, index) {
         $("#task-description").append("<li>" + item + "</li>")
     });
-    //Story
+    // Story
     data.story_messages.forEach(function (item) {
     $("#story-text").append(item);
     });
-
+    // TimeCore
+    data.status_timecore.forEach(function (item) {
+    $("#zeitkern-content").append(item);
+    });
+    // diary
+    data.status_diary.forEach(function (item) {
+    $("#tagebuch-content").append(item);
+    });
 
     hints = data.hints;
 }
