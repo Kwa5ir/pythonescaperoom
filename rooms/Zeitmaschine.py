@@ -6,12 +6,14 @@ class Zeitmaschine(EscapeRoom):
     def __init__(self):
         super().__init__()
         self.set_metadata("Julia, Peter, Sebastian", __name__)
+        #self.add_level(self.create_level1())
         self.add_level(self.create_level2())
         self.add_level(self.create_level3())
-        #self.add_level(self.create_level4())
+        self.add_level(self.create_level4())
         #self.add_level(self.create_level5())
-        self.add_level(self.create_level6())
+        #self.add_level(self.create_level6())
         self.add_level(self.create_level7())
+        #self.add_level(self.create_LevelN)
         
 
 ### LEVELS ###
@@ -98,7 +100,7 @@ class Zeitmaschine(EscapeRoom):
         return {"task_messages": task_messages, "hints": hints, "solution_function": self.found_SECRET, "data": data, "story_messages": story_messages}
 
 
-    def create_level6(self):
+    def create_level4(self):
         gitter = [
         [3, 7, 5, 1, 9, 8, 4, 6, 2],
         [8, 1, 9, 4, 6, 2, 7, 5, 3],
@@ -188,7 +190,7 @@ class Zeitmaschine(EscapeRoom):
                     ergebnis += buchstaben[key]
         return ergebnis
     
-#Level6
+#Level4
     def finde_defekt(self, data):
         for z in range(9):
             for s in range(9):
