@@ -1,7 +1,7 @@
 import random
 import string
 from EscapeRoom import EscapeRoom
-from level01.level01 import create_level1
+from dynamic_level01.dynamic_level01 import create_level1
 
 class DynamicRoom(EscapeRoom):
 

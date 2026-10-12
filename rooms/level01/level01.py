@@ -1,17 +1,16 @@
-
 import random
 import string
-from .lochkarte import erstelle_lochkarte
-
+from EscapeRoom import EscapeRoom
 
 def create_level1():
+    
+    author = "Peter"
     print("Level 1 created")
-    erstelle_lochkarte("Level 1 created")
-
+    
     secret = "hallo"
     task_messages = [
         """
-        Du findest eine Lochkarte mit einer Notiz
+        Some The
         <img src="static/lochkarten_raetsel.png" id="story-img">
         """
 
@@ -20,12 +19,9 @@ def create_level1():
         """
         <div class="story-part">
             <p class="story-intro">
-                Als das Licht erlischt, finde ich mich in einer völlig anderen Umgebung wieder.
-                Der Keller ist verschwunden. Stattdessen stehe ich in einer alten Werkstatt.
-                Überall liegen Pläne, Werkzeuge und Bauteile herum. Durch die Fenster fällt
-                das Licht eines sonnigen Tages, und auf einem Kalender entdecke ich das Datum: 1924.
+                TEXT
             </p>
-            <img src="static/room1/room1a.png" class="story-img">
+            <img src="static/room1/room1a.png" id="story-img">
         
             <p class="button-center">
                 <button type="button" class="story-next btn btn-primary">Weiter</button>    
@@ -36,7 +32,7 @@ def create_level1():
             <p class="story-intro">
                 Vor dir auf dem Boden liegt der zerbrochene Zeitkern
             </p>
-            <img src="static/timecristal.png"  class="story-img">
+            <img src="static/timecristal.png" id="story-img">
             <p class="button-center">
                 <button type="button" class="story-back btn btn-secondary">Zurück</button>
             </p>
@@ -51,7 +47,7 @@ def create_level1():
         
         
     ]
-    return {"task_messages": task_messages, "hints": hints, "solution_function": double_solution, "data": secret, "story_messages": story_messages}
+    return {"task_messages": task_messages, "hints": hints, "solution_function": double_solution, "data": secret, "story_messages": story_messages, "author": author}
 
 
 ### SOLUTIONS ###
