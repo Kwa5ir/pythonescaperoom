@@ -183,7 +183,7 @@ function show_level(data) {
     $("#level").text(level + 1);
     $("#task-description").empty();
     $("#story-text").empty();
-    $("#timecore").empty();
+    $("#zeitkern-content").empty();
     $("#tagebuch-content").empty();
     $("#hints").empty().hide();
     $("#author").text(data.author);

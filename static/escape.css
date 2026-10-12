@@ -196,8 +196,11 @@ h2 i {
     margin: 14px 0;
     color: #443729;
     font-family: Georgia, "Times New Roman", serif;
-    font-size: 1.2rem;
+    font-size: 1.4rem;
     line-height: 1.8;
+     white-space: pre-line; /*  for LineBReaks*/
+    /*white-space: pre-wrap;*/
+    text-align: center;
     
 }
 
@@ -349,6 +352,8 @@ code {
     padding: 16px;
     margin-top: 16px;
     color: #78350f;
+    border: 1px solid var(--brass);
+    border-radius: 10px;
 }
 #hint-img  {
   display: block;
