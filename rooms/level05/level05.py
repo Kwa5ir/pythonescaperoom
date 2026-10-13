@@ -56,6 +56,7 @@ def create_level5():
         
         
     ]
+    
     return {"task_messages": task_messages, "hints": hints, "solution_function": double_solution, "data": secret, "story_messages": story_messages, "author": author, "status_timecore":status_timecore, "status_diary": status_diary }
 
 

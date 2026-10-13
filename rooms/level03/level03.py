@@ -1,7 +1,7 @@
 import random
 
 def create_level3():
-    author = "Guybrush Threepwood"
+    author = "Sebastian"
     data = [
     "[17.04.1912] SECRET: E",
     "[03.03.1912] INFO: Zeitspule kalibriert",
@@ -57,7 +57,7 @@ def create_level3():
 
 ### SOLUTIONS ###
 #Level3
-def found_SECRET(self, data):
+def found_SECRET(data):
     buchstaben = {}
     for log in data:
         log_new = log.split("] ")
