@@ -33,6 +33,30 @@ function register_clickhandler() {
         previousPart.show();
     }
     });
+    $(document)
+        .off("click.roomPanels", ".room-panel__toggle")
+        .on("click.roomPanels", ".room-panel__toggle", function () {
+            const button = this;
+            const wasOpen = button.getAttribute("aria-expanded") === "true";
+
+            // Beide Panels schließen
+            document.querySelectorAll(".room-panel__toggle").forEach((item) => {
+                item.setAttribute("aria-expanded", "false");
+            });
+
+            document.querySelectorAll(".room-panel__content").forEach((item) => {
+                item.hidden = true;
+            });
+
+            // Nur das angeklickte Panel öffnen, falls es vorher geschlossen war
+            if (!wasOpen) {
+                button.setAttribute("aria-expanded", "true");
+                document
+                    .getElementById(button.getAttribute("aria-controls"))
+                    .hidden = false;
+            }
+    });
+
     $("#btn_submit").click(function () {
         upload();
     });
@@ -159,16 +183,26 @@ function show_level(data) {
     $("#level").text(level + 1);
     $("#task-description").empty();
     $("#story-text").empty();
+    $("#zeitkern-content").empty();
+    $("#tagebuch-content").empty();
     $("#hints").empty().hide();
+    $("#author").text(data.author);
     // TAsk 
     data.tasks.forEach(function (item, index) {
         $("#task-description").append("<li>" + item + "</li>")
     });
-    //Story
+    // Story
     data.story_messages.forEach(function (item) {
     $("#story-text").append(item);
     });
-
+    // TimeCore
+    data.status_timecore.forEach(function (item) {
+    $("#zeitkern-content").append(item);
+    });
+    // diary
+    data.status_diary.forEach(function (item) {
+    $("#tagebuch-content").append(item);
+    });
 
     hints = data.hints;
 }

@@ -91,6 +91,7 @@ Every level needs to return the following data structure:
 
 ```
     def create_level1(self):
+		author: "Guybrush Threepwood"
         print("Level 1 created")
         secret = "hallo"
         task_messages = [
@@ -99,10 +100,20 @@ Every level needs to return the following data structure:
         story_messages = [
            "<p>Du betrittst das alte Arbeitszimmer deines Urgroßvaters.</p>"
         ]
+		    status_timecore = [
+        """
+        <img src="/static/timecristal.png" id="status-img">
+        """
+		]
+		status_diary = [
+			"""
+			Verwischte Seiten eines Tagebuches, nichts zu lesen.
+			"""
+		]
         hints = [
             "Nichts"
         ]
-        return {"task_messages": task_messages, "hints": hints, "solution_function": self.double_solution, "data": secret, "story_messages": story_messages}
+        return {"task_messages": task_messages, "hints": hints, "solution_function": double_solution, "data": secret, "story_messages": story_messages, "author": author, "status_timecore":status_timecore, "status_diary": status_diary }
 ```
 
 Have a look at the existing classes as a reference.
