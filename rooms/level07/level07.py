@@ -1,5 +1,6 @@
+import random
 def create_level7():
-    
+    author = "Guybrush Threepwood"
     data = ["friedrich_bergmann", "zeitschleife", "Forschungsnotizen", "Zeitkern", "Energiequelle", "nullzeiger", "Tachyonen", "Rückkehrprotokoll", "Familie", "energiefluss", "fluxkompensator"]
 
     story_messages = [
@@ -19,7 +20,18 @@ def create_level7():
     "Der Großvater hatte euch auch früher etwas von römischen Zahlen erzählt.",
     "> = Größer als"
     ]
-    return {"task_messages": task_messages, "hints": hints, "solution_function": found_words, "data": data, "story_messages": story_messages}
+    status_timecore = [
+        """
+        <img src="/static/timecristal.png" id="status-img">
+        """
+    ]
+
+    status_diary = [
+        """
+        Verwischte Seiten eines Tagebuches, nichts zu lesen.
+        """
+    ]
+    return {"task_messages": task_messages, "hints": hints, "solution_function": found_words, "data": data, "story_messages": story_messages, "author": author, "status_timecore":status_timecore, "status_diary": status_diary }
 
   
 
