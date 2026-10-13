@@ -39,7 +39,7 @@ def create_level6():
     ]
     status_timecore = [
         """
-        <img src="/static/timecristal.png" id="status-img">
+        <img src="/static/timecore/timecoe06.png" id="status-img">
         """
     ]
 
