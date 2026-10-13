@@ -1,0 +1,66 @@
+import random
+
+def create_level3():
+    
+    data = [
+    "[17.04.1912] SECRET: E",
+    "[03.03.1912] INFO: Zeitspule kalibriert",
+    "[21.03.1912] SECRET: T",
+    "[09.03.1912] ERROR: SECRET-Modul nicht gefunden",
+    "[24.02.1912] SECRET: E",
+    "[19.02.1912] ERROR: Spannung zu niedrig",
+    "[14.02.1912] SECRET: Z",
+    "[04.03.1912] DEBUG: Resonanz bei 44 Hz",
+    "[31.05.1912] SECRET: N",
+    "[01.03.1912] INFO: DeLorean noch nicht verfügbar",
+    "[27.04.1912] SECRET: R",
+    "[07.03.1912] WARN: Gehäuse überhitzt",
+    "[18.03.1912] SECRET: I",
+    "[15.05.1912] DEBUG: Protokoll gesichert",
+    "[04.04.1912] SECRET: K",
+    "[12.02.1912] INFO: Messreihe abgeschlossen",
+    "[03.03.1912] DEBUG: secret: x",
+    ]
+    
+    story_messages = [
+        "Die Zeitmaschine zeigt das Jahr 1912. Ihr befindet euch in einem verlassenen Bahnhof,",
+        "welcher zu einem notdürftigen Labor umgebaut wurde.",
+        "Plötzlich fängt die Zeitmaschine an, euch verschiedene Log-Einträge anzuzeigen:",
+        "_________________________________________________________________________________________________",
+        "<br>".join(data),
+        "_________________________________________________________________________________________________",
+    ]
+    
+    task_messages = [
+        "Ihr müsst die notwendigen Log-Einträge filtern um an das Lösungswort zu kommen."
+    ]
+
+    hints = [
+        "Nicht jede Zeile erzählt die Wahrheit.",
+        "Achtet auf das Datum der Einträge."
+    ]
+
+    return {"task_messages": task_messages, "hints": hints, "solution_function": found_SECRET, "data": data, "story_messages": story_messages}
+
+
+
+### SOLUTIONS ###
+#Level3
+def found_SECRET(self, data):
+    buchstaben = {}
+    for log in data:
+        log_new = log.split("] ")
+        if log_new[1].startswith("SECRET:"):
+            log_datum = log.split("[")[1].split("]")[0]
+            datum_teile = log_datum.split(".")
+            tag = int(datum_teile[0])
+            monat = int(datum_teile[1])
+            key = tag + monat * 100
+            buchstaben[key] = log[-1]
+    ergebnis = ""
+    for monat in range(1, 13):
+        for tag in range(1,32):
+            key = tag + monat * 100
+            if key in buchstaben:
+                ergebnis += buchstaben[key]
+    return ergebnis
