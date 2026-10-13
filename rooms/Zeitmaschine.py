@@ -12,7 +12,7 @@ class Zeitmaschine(EscapeRoom):
 
     def __init__(self):
         super().__init__()
-        self.set_metadata("Markus", __name__)
+        self.set_metadata("Team HH04", __name__)
         self.add_level(create_level1())
         self.add_level(create_level2())
         self.add_level(create_level3())

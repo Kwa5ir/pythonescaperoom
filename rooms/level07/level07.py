@@ -38,7 +38,7 @@ def create_level7():
 ### SOLUTIONS ###
 
 #Level7
-def found_words(self, data):
+def found_words(data):
     solution_words = []
     for word in data:
         if word[0].isupper() and len(word) > 10:
