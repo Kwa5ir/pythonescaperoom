@@ -17,8 +17,8 @@ def create_level2():
     data = zufallswerte
 
     story_messages = [
-        "Die Zeitmaschine zeigt das Jahr 1899. Anscheinend seid ihr ",
-        "in der Werkstatt eures Urgroßvaters, damals noch ein junger Erfinder, gelandet.",
+        "Die Zeitmaschine zeigt das Jahr 1899. Anscheinend bist du ",
+        "in der Werkstatt deines Urgroßvaters, damals noch ein junger Erfinder, gelandet.",
         "Auf einer Bank liegt sein aufgeschlagenes Messheft. Es handelt sich offenbar um",
         "Frequenzmessungen an der Zeitspule.",
         "_________________________________________________________________________________________________",
@@ -30,7 +30,7 @@ def create_level2():
         "Am Rand der letzten Seite steht eine Notiz:",
         "<b>'Die Spule läuft nur ruhig, wenn der Messwert größer als 20 und kleiner als 70 ist.",
         "Alles andere sind Störungen. Den Durchschnitt der ruhigen Werte in die Spule eingeben.'</b>", 
-        "Ihr stellt fest, dass in das Eingabefeld keine Nachkommastellen eingegeben werden können.",
+        "Du stellt fest, dass in das Eingabefeld keine Nachkommastellen eingegeben werden können.",
         "Es muss sich also um einen abgerundeten Messwert handeln."
         ]
     status_timecore = [
