@@ -1,7 +1,8 @@
 import random
 import string
 from .lochkarte import erstelle_lochkarte
-
+from PIL import Image
+import numpy as np
 
 def create_level1():
     print("Level 1 created")

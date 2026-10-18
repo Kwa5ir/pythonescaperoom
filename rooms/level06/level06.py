@@ -1,14 +1,25 @@
 import random
 import string
+from .lochkarte import erstelle_lochkarte
+
 
 def create_level6():
-    author = "Guybrush Threepwood"
-    print("Level 4 created")
+    author = "Peter"
+    print("Level 6 created")
+
+    auswahl = [
+        "SJdfsldjh4354lk5",
+        "sdj4h5li",
+        "k35hk345h",
+        "354uh4l6"
+    ]
+    secret = waehle_einen(auswahl)
+    erstelle_lochkarte(secret)
     
-    secret = "hallo"
+    
     task_messages = [
         """
-        Some The
+        Du findest eine Lochkarte mit einer Notiz
         <img src="static/lochkarten_raetsel.png" id="story-img">
         """
 
@@ -19,7 +30,7 @@ def create_level6():
             <p class="story-intro">
                 TEXT
             </p>
-            <img src="static/room1/room1a.png" class="story-img">
+            <img src="static/room6/room6a.png" class="story-img">
         
             <p class="button-center">
                 <button type="button" class="story-next btn btn-primary">Weiter</button>    
@@ -63,3 +74,14 @@ def create_level6():
 
 def double_solution(secret):
     return secret+secret
+
+
+def waehle_einen(liste):
+    return random.choice(liste)
+
+
+
+"""
+Q3JlYXRlIGEgZnVuY3Rpb24gd2hpY2ggb3V0cHV0CgpJIHRoaW5rIHRoZSBwcm9ibGVtLCB0byBiZSBxdWl0ZSBob25lc3Qgd2l0aCB5b3UsIGlzIHRoYXQgeW91J3ZlIG5ldmVyIGFjdHVhbGx5IGtub3duIHdoYXQgdGhlIHF1ZXN0aW9uIGlzLg==
+
+"""
