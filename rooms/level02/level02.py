@@ -17,13 +17,23 @@ def create_level2():
     data = zufallswerte
 
     story_messages = [
-        "Die Zeitmaschine zeigt das Jahr 1899. Anscheinend seid ihr ",
-        "in der Werkstatt eures Urgroßvaters, damals noch ein junger Erfinder, gelandet.",
-        "Auf einer Bank liegt sein aufgeschlagenes Messheft. Es handelt sich offenbar um",
-        "Frequenzmessungen an der Zeitspule.",
-        "_________________________________________________________________________________________________",
-        " · ".join(data),
-        "_________________________________________________________________________________________________",
+        f"""
+        <div class="story-part">
+            <p class="story-intro">
+                Die Zeitmaschine zeigt das Jahr 1899. Anscheinend seid ihr ,
+               in der Werkstatt eures Urgroßvaters, damals noch ein junger Erfinder, gelandet. 
+               Auf einer Bank liegt sein aufgeschlagenes Messheft. Es handelt sich offenbar um,
+               Frequenzmessungen an der Zeitspule.
+            </p>
+        </div>
+        <div class="story-part">
+            <p class="story-intro">
+                {"<br>  · " .join(map(str,data))},
+        
+            </p>
+        </div>
+        """
+        
         ]
 
     task_messages = [            
