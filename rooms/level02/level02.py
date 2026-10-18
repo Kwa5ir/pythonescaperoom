@@ -4,7 +4,7 @@ import random
 ### LEVELS ###
 
 def create_level2():
-    author = "Guybrush Threepwood"
+    author = "Peter"
     zufallswerte = []
     for i in range (30):
         c = random.randint(5, 95)
@@ -13,11 +13,11 @@ def create_level2():
     for i in range (random.randint(4, 6)):
         c = random.uniform(42, 143)
         wert = f"{c:.1f}".replace(".",",")
-        zufallswerte.append(wert + "kHz")
+        zufallswerte.append(wert + " kHz")
     for i in range(random.randint(4, 9)):
         c = random.uniform(5, 95)
         wert = f"{c:.1f}".replace(".",",")
-        zufallswerte.append(wert + "Hz")
+        zufallswerte.append(wert + " Hz")
     zufallswerte.append("70 Hz")
     zufallswerte.append("20 Hz")
     random.shuffle(zufallswerte)
@@ -32,10 +32,12 @@ def create_level2():
                in der Werkstatt eures Urgroßvaters, damals noch ein junger Erfinder, gelandet. 
                Auf einer Bank liegt sein aufgeschlagenes Messheft. Es handelt sich offenbar um,
                Frequenzmessungen an der Zeitspule.
+               <img src="static/room2/room2a.png" id="story-img">
             </p>
         </div>
         <div class="story-part">
-            <p class="story-intro">
+            <p class="code">
+                 · 
                 {"<br>  · " .join(map(str,data))}
         
             </p>
