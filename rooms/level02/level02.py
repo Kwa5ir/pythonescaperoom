@@ -40,9 +40,8 @@ def create_level2():
             <p class="code">
             <img src="static/room2/messwerte.png" id="story-img">   
                 <br> · 
-                {"<br>  · " .join(map(str,data))}
-            
-        
+                {" · " .join(map(str,data))}
+                 
             </p>
         </div>
         """
@@ -101,7 +100,8 @@ def mittel_messwert(data):
     mittelwert = summe // anzahl
     return mittelwert
 
-# function
+### Functions
+# Create Plot
 def erstelle_grafik(zufallswerte):
     messwerte_hz = []
     for wert in zufallswerte:
@@ -116,7 +116,7 @@ def erstelle_grafik(zufallswerte):
     messnummern = range(1, len(messwerte_hz) + 1)
 
     plt.plot(messnummern, messwerte_hz, marker="o")
-    plt.title("Messwerteprotokoll 1899 von  " + "F.W. Bergmann"  )
+    plt.title("Messwertprotokoll 1899 von  " + "F.W. Bergmann"  )
     plt.xlabel("Messung")
     plt.ylabel("Frequenz (Hz)")
     plt.grid(True)
