@@ -27,12 +27,13 @@ def create_level4():
 
     story_messages = [
         "Platzhalter",
+        '<img src="/static/room4/room04b.png" id="status-img">',
     ]
 
     task_messages = ["Platzhalter"]
     status_timecore = [
         """
-        <img src="/static/timecristal.png" id="status-img">
+        <img src="/static/timecore/timecoe04.png" id="status-img">
         """
     ]
 

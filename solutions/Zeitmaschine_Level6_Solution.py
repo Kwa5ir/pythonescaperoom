@@ -22,7 +22,7 @@ GRID_X = (CARD_W - GRID_W) // 2
 GRID_Y = TOP
 
 
-def decode_card(image_path, MESSAGE_LENGTH):
+def run(image_path):
     image = Image.open(image_path).convert("L")
     pixels = np.asarray(image)
 
@@ -54,8 +54,4 @@ def decode_card(image_path, MESSAGE_LENGTH):
         decoded.append(chr(value))
 
     return "".join(decoded)
-
-
-if __name__ == "__main__":
-    result = decode_card(IMAGE_PATH)
-    return result
+    
