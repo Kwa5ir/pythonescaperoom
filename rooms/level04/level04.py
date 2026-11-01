@@ -60,7 +60,7 @@ def create_level4():
                      "und an die Spule zu gelangen."]
     status_timecore = [
         """
-        <img src="/static/timecristal.png" id="status-img">
+        <img src="/static/timecore/timecoe04.png" id="status-img">
         """
     ]
 
