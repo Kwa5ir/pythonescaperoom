@@ -56,7 +56,7 @@ NOTFALLPROTOKOLL: 7 SPRÜNGE ERFORDERLICH
 
 
 
-    ]
+
     story_messages = [ 
         """
         <div class="story-part">

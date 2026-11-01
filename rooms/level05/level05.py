@@ -8,7 +8,7 @@ def rueckwaerts(text):
     return text[::-1]
 
 def create_level5():
-    author = "Julia
+    author = "Julia"
     bergmann_sprueche = {
         8: "ZIELKOORDINATE GEFUNDEN",
         3: "RUECKKEHR NICHT MOEGLICH",
