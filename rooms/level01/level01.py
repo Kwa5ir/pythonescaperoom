@@ -130,7 +130,7 @@ NOTFALLPROTOKOLL: 7 SPRÜNGE ERFORDERLICH
         'Zähle, wie oft jedes Zeichen vorkommt. Ein Lexikon hilft dabei.',
         'Der Abstand zwischen dem häufigsten Zeichen und E ist die Verschiebung. Nach Z geht das Alphabet mit 0 bis 9 weiter.',
     ]
-    return {"task_messages": task_messages, "hints": hints, "solution_function": double_solution, "data": secret, "story_messages": story_messages, "author": author, "status_timecore":status_timecore, "status_diary": status_diary } 
+    return {"task_messages": task_messages, "hints": hints, "solution_function": level1_solution, "data": data, "story_messages": story_messages, "author": author, "status_timecore": status_timecore, "status_diary": status_diary}
 
 
 ### SOLUTIONS ###
