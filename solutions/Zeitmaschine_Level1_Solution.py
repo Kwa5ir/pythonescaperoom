@@ -20,3 +20,5 @@ def prolog_solution(anzeigen):
         woerter.append(entschluesseln(geheim))
  
     return woerter[-1]
+
+def run(data):

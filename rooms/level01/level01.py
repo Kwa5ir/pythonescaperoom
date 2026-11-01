@@ -30,28 +30,13 @@ def create_level1():
     data = anzeigen
 
     task_messages = [
-        """
-        <p>Auf dem Schreibtisch liegt ein Brief.</p>
-        <p><i>
-            Wenn du diese Zeilen liest, ist der Zeitkern vermutlich bereits aktiv.<br>
-            Ich habe die Maschine nie fertiggestellt. Jeder Sprung benötigt eine Berechnung,
-            die nur jemand ausführen kann, der meine Nachricht versteht.<br>
-            Folge den Zeitmarken. Vertraue nicht jeder Anzeige.<br>
-            ~Friedrich Wilhelm Bergmann, 1924
-        </i></p>
-        <p>Beim Einschalten erscheint auf dem Bildschirm:</p>
-        <pre>
-ZEITKERN AKTIV
-AKTUELLE ZEITKOORDINATE: UNBEKANNT
-SYSTEMSTATUS: BESCHÄDIGT
-NOTFALLPROTOKOLL: 7 SPRÜNGE ERFORDERLICH
-        </pre>
-        """,
+
         """
         <p>Darunter flackert eine Liste verschlüsselter Anzeigen, jede mit einer Zeitmarke,
         zum Beispiel <code>1924-03-07 | KPL</code>.</p>
         <p>Schreibe eine Funktion, die die Liste auswertet und die <b>Jahreszahl der Startsequenz</b> zurückgibt.</p>
-        """
+        """,
+        data
     ]
 
 
@@ -75,7 +60,7 @@ NOTFALLPROTOKOLL: 7 SPRÜNGE ERFORDERLICH
 
         <div class="story-part" style="display: none;">
             <p class="story-intro">
-                Ich bin in der Vergangenheit gelandet – in der Werkstatt meines Urgroßvaters.
+                Ich bin in der Vergangenheit gelandet - in der Werkstatt meines Urgroßvaters.
                 Noch bevor ich die Situation begreifen kann, erkenne ich die Maschine wieder. 
                 Es handelt sich um eine frühere Version der Zeitmaschine aus dem Keller. 
                 Durch unseren Zeitsprung wurde sie jedoch schwer beschädigt. 
@@ -134,7 +119,7 @@ NOTFALLPROTOKOLL: 7 SPRÜNGE ERFORDERLICH
         'Nach Z geht das Alphabet mit 0 bis 9 weiter.',     
         
     ]
-    return {"task_messages": task_messages, "hints": hints, "solution_function": double_solution, "data": secret, "story_messages": story_messages, "author": author, "status_timecore":status_timecore, "status_diary": status_diary } 
+    return {"task_messages": task_messages, "hints": hints, "solution_function": zeitsprung_solution, "data": anzeigen, "story_messages": story_messages, "author": author, "status_timecore":status_timecore, "status_diary": status_diary } 
 
 
 ### SOLUTIONS ###
