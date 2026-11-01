@@ -147,7 +147,7 @@ def entschluesseln(wort):
         ergebnis += ZEICHEN[neue_position]
     return ergebnis
  
-def prolog_solution(anzeigen):
+def zeitsprung_solution(anzeigen):
     echte = []
     for anzeige in anzeigen:
         if anzeige.startswith("1924"):
