@@ -107,7 +107,7 @@ def create_level5():
 
 ### SOLUTIONS ###
 
-def level5_solution(data):
+def png_solution(data):
     ende_bild = data.find(b"IEND") + 8
     versteck = data[ende_bild:].decode("utf-8")
     funksprueche = {}
