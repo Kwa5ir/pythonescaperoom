@@ -28,23 +28,7 @@ def create_level1():
 
 
     task_messages = [
-        """
-        <p>Auf dem Schreibtisch liegt ein Brief.</p>
-        <p><i>
-            Wenn du diese Zeilen liest, ist der Zeitkern vermutlich bereits aktiv.<br>
-            Ich habe die Maschine nie fertiggestellt. Jeder Sprung benötigt eine Berechnung,
-            die nur jemand ausführen kann, der meine Nachricht versteht.<br>
-            Folge den Zeitmarken. Vertraue nicht jeder Anzeige.<br>
-            ~Friedrich Wilhelm Bergmann, 1924
-        </i></p>
-        <p>Beim Einschalten erscheint auf dem Bildschirm:</p>
-        <pre>
-ZEITKERN AKTIV
-AKTUELLE ZEITKOORDINATE: UNBEKANNT
-SYSTEMSTATUS: BESCHÄDIGT
-NOTFALLPROTOKOLL: 7 SPRÜNGE ERFORDERLICH
-        </pre>
-        """,
+
         """
         <p>Darunter erscheint die verschlüsselte Nachricht deines Urgroßvaters:</p>
         <pre style="white-space: pre-wrap;">""" + geheimtext + """</pre>

@@ -3,6 +3,9 @@ import string
 from .lochkarte import erstelle_lochkarte
 
 
+def waehle_einen(liste):
+    return random.choice(liste)
+
 def create_level6():
     author = "Peter"
     print("Level 6 created")
@@ -76,8 +79,6 @@ def double_solution(secret):
     return secret+secret
 
 
-def waehle_einen(liste):
-    return random.choice(liste)
 
 
 
