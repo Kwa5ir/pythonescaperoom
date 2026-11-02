@@ -1,3 +1,8 @@
+NUMMERN = [8, 3, 12]  
+
+def rueckwaerts(text):
+    return text[::-1]
+
 def run(data):
 ende_bild = data.find(b"IEND") + 8
     versteck = data[ende_bild:].decode("utf-8")

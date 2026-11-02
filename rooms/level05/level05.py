@@ -1,5 +1,4 @@
 import random
-from EscapeRoom import EscapeRoom
 
 BILD = "static/room5/room5a.png"   # das Wanduhrbild
 NUMMERN = [8, 3, 12]             # die Zahlen aus Zeitstufe 4 
