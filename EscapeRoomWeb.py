@@ -75,6 +75,9 @@ def get_level(room_nr, level_nr):
 
 @app.route('/rooms/<int:room_nr>/levels/<int:level_nr>/solve', methods=['POST'])
 def post_solve_level(room_nr, level_nr):
+    print("room_nr:", room_nr)
+    print("rooms:", game.get_rooms())
+    print("Anzahl Räume:", len(game.get_rooms()))
     room = game.get_rooms()[room_nr]
     level = room.get_levels()[level_nr]
     file = request.files['file']
