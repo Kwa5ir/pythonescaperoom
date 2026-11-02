@@ -43,7 +43,15 @@ class EscapeRoom:
         solution = self.run_code(solution_filename, data)
         self.last_solution = solution
         correct = solution == correct_function(data)
+
+        if correct:
+            self.write_diary(diary)
+        
         return {"correct": correct, "solution": solution}
+        
+    def write_diary(self,diary):
+        with open("diary.txt", "a", encoding="utf-8") as file:
+            file.write(diary + "\n")
 
     def run_code(self, filename, data):
         try:

@@ -36,7 +36,7 @@ def create_level1():
         zum Beispiel <code>1924-03-07 | KPL</code>.</p>
         <p>Schreibe eine Funktion, die die Liste auswertet und die <b>Jahreszahl der Startsequenz</b> zurückgibt.</p>
         """,
-        data
+        "<br>".join(data)
     ]
 
 
