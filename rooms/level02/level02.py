@@ -7,6 +7,9 @@ import matplotlib.pyplot as plt
 
 def create_level2():
     author = "Peter"
+    with open("static/diary.txt", "r", encoding="utf-8") as file:
+        status_diary = file.readlines()
+
     zufallswerte = []
     for i in range (30):
         c = random.randint(5, 95)
@@ -63,9 +66,9 @@ def create_level2():
         """
     ]
 
-    status_diary = [
+    diary = [
         """
-        Verwischte Seiten eines Tagebuches, nichts zu lesen.
+        TBD
         """
     ]
     hints = [
@@ -74,7 +77,7 @@ def create_level2():
         "Ganzzahlig teilen: // statt /"
     ]
 
-    return {"task_messages": task_messages, "hints": hints, "solution_function": mittel_messwert, "data": data, "story_messages": story_messages, "author": author, "status_timecore":status_timecore, "status_diary": status_diary }
+    return {"task_messages": task_messages, "hints": hints, "solution_function": mittel_messwert, "data": data, "story_messages": story_messages, "author": author, "status_timecore":status_timecore, "status_diary": status_diary , "diary": diary}
 
 
 ### SOLUTIONS ###

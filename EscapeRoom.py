@@ -39,7 +39,7 @@ class EscapeRoom:
     def get_last_solution(self):
         return self.last_solution
 
-    def check_solution(self, solution_filename, correct_function, data):
+    def check_solution(self, solution_filename, correct_function, data, diary):
         solution = self.run_code(solution_filename, data)
         self.last_solution = solution
         correct = solution == correct_function(data)
@@ -50,8 +50,9 @@ class EscapeRoom:
         return {"correct": correct, "solution": solution}
         
     def write_diary(self,diary):
-        with open("diary.txt", "a", encoding="utf-8") as file:
-            file.write(diary + "\n")
+        with open("static/diary.txt", "a", encoding="utf-8") as file:
+            print(diary)
+            file.write("".join(diary)  + "\n")
 
     def run_code(self, filename, data):
         try:

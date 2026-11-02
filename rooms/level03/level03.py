@@ -2,6 +2,8 @@ import random
 
 def create_level3():
     author = "Sebastian"
+    with open("static/diary.txt", "r", encoding="utf-8") as file:
+        status_diary = file.readlines()
     data = [
     "[17.04.1912] SECRET: E",
     "[03.03.1912] INFO: Zeitspule kalibriert",
@@ -40,9 +42,9 @@ def create_level3():
         """
     ]
 
-    status_diary = [
+    diary = [
         """
-        Verwischte Seiten eines Tagebuches, nichts zu lesen.
+        TBD
         """
     ]
     hints = [
@@ -51,7 +53,7 @@ def create_level3():
     ]
 
 
-    return {"task_messages": task_messages, "hints": hints, "solution_function": found_SECRET, "data": data, "story_messages": story_messages, "author": author, "status_timecore":status_timecore, "status_diary": status_diary }
+    return {"task_messages": task_messages, "hints": hints, "solution_function": found_SECRET, "data": data, "story_messages": story_messages, "author": author, "status_timecore":status_timecore, "status_diary": status_diary , "diary": diary}
 
 
 

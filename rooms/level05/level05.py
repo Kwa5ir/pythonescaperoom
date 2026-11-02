@@ -9,6 +9,8 @@ def rueckwaerts(text):
 
 def create_level5():
     author = "Julia"
+    with open("static/diary.txt", "r", encoding="utf-8") as file:
+        status_diary = file.readlines()
     bergmann_sprueche = {
         8: "ZIELKOORDINATE GEFUNDEN",
         3: "RUECKKEHR NICHT MOEGLICH",
@@ -88,7 +90,7 @@ def create_level5():
         """
     ]
  
-    status_diary = [
+    diary = [
         """
         Ich habe entdeckt, dass jeder Sprung einen Teil meiner Erinnerung verändert.
         Wenn du zurückkehren willst, musst du dich an die ursprüngliche Reihenfolge halten.
@@ -102,7 +104,7 @@ def create_level5():
     ]
 
     
-    return {"task_messages": task_messages, "hints": hints, "solution_function": png_solution, "data": data, "story_messages": story_messages, "author": author, "status_timecore":status_timecore, "status_diary": status_diary }
+    return {"task_messages": task_messages, "hints": hints, "solution_function": png_solution, "data": data, "story_messages": story_messages, "author": author, "status_timecore":status_timecore, "status_diary": status_diary, "diary": diary }
 
 
 ### SOLUTIONS ###
