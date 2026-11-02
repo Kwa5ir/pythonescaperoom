@@ -1,5 +1,4 @@
 import random
-from EscapeRoom import EscapeRoom
 
 ZEICHEN = "ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789"
  
