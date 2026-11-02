@@ -102,7 +102,7 @@ def create_level5():
     ]
 
     
-    return {"task_messages": task_messages, "hints": hints, "solution_function": png_solution, "data": secret, "story_messages": story_messages, "author": author, "status_timecore":status_timecore, "status_diary": status_diary }
+    return {"task_messages": task_messages, "hints": hints, "solution_function": png_solution, "data": data, "story_messages": story_messages, "author": author, "status_timecore":status_timecore, "status_diary": status_diary }
 
 
 ### SOLUTIONS ###
