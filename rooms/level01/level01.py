@@ -2,44 +2,40 @@ import random
 from EscapeRoom import EscapeRoom
 
 ZEICHEN = "ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789"
-VERSCHIEBUNG = 7
+ 
+BOTSCHAFT = ("WER DIESE ZEILEN LESEN KANN HAT DEN ERSTEN SCHRITT GESCHAFFT "
+             "DIE MASCHINE BRAUCHT EIN ZIEL UND DIESES ZIEL LIEGT IN MEINER JUGEND "
+             "IN DER WERKSTATT MEINES VATERS DIE STARTSEQUENZ LAUTET 1899")
 
-def verschluesseln(wort):
+def verschluesseln(text, verschiebung):
     ergebnis = ""
-    for z in wort:
-        position = ZEICHEN.index(z)
-        neue_position = (position + VERSCHIEBUNG) % len(ZEICHEN)
-        ergebnis += ZEICHEN[neue_position]
+    for z in text:
+        if z == " ":
+            ergebnis += " "                    # Leerzeichen bleiben stehen
+        else:
+            position = ZEICHEN.index(z)
+            neue_position = (position + verschiebung) % len(ZEICHEN)
+            ergebnis += ZEICHEN[neue_position]
     return ergebnis
+
 
 def create_level1():
     author = "Julia"
-    woerter = ["DIE", "STARTSEQUENZ", "LAUTET", "1899"]   # 1899 ist Jahr der ersten Zeitstufe 
-    anzeigen = []
-    for i in range(len(woerter)):
-        tag = (i + 1) * 6 + random.randint(0, 4)          # Tage steigen immer an
-        anzeigen.append(f"1924-03-{tag:02d} | {verschluesseln(woerter[i])}")
  
-    stoerungen = ["ZEITKERN", "FEHLER", "STOPP", "RUECKKEHR", "1931"]
-    for i in range(random.randint(3, 5)):
-        jahr = random.randint(1925, 1999)
-        tag = random.randint(1, 28)
-        anzeigen.append(f"{jahr}-03-{tag:02d} | {verschluesseln(random.choice(stoerungen))}")
- 
-    random.shuffle(anzeigen)
-    data = anzeigen
+    verschiebung = random.randint(1, 35)
+    geheimtext = verschluesseln(BOTSCHAFT, verschiebung)
+    data = geheimtext
+
 
     task_messages = [
 
         """
-        <p>Darunter flackert eine Liste verschlüsselter Anzeigen, jede mit einer Zeitmarke,
-        zum Beispiel <code>1924-03-07 | KPL</code>.</p>
-        <p>Schreibe eine Funktion, die die Liste auswertet und die <b>Jahreszahl der Startsequenz</b> zurückgibt.</p>
-        """,
-        "<br>".join(data)
+        <p>Darunter erscheint die verschlüsselte Nachricht deines Urgroßvaters:</p>
+        <pre style="white-space: pre-wrap;">""" + geheimtext + """</pre>
+        <p>Dein Programm bekommt genau diesen Text als <code>data</code>.
+        Schreibe eine Funktion, die die Nachricht entschlüsselt und die <b>Jahreszahl der Startsequenz</b> zurückgibt.</p>
+        """
     ]
-
-
 
 
     story_messages = [ 
@@ -48,7 +44,7 @@ def create_level1():
             <p class="story-intro">
                 Als das Licht erlischt, finde ich mich in einer völlig anderen Umgebung wieder. Der Keller ist verschwunden. 
                 Stattdessen stehe ich in einer alten Werkstatt. Überall liegen Pläne, Werkzeuge und Bauteile herum. 
-                Durch die Fenster fällt das Licht eines sonnigen Tages, und auf einem Kalender entdecke ich das Datum: 1924.
+                Durch die Fenster fällt das Licht eines sonnigen Tages, und auf einem Kalender entdecke ich das Datum 1924.
 
             </p>
             <img src="static/room1/room1a.png" id="story-img">
@@ -60,7 +56,7 @@ def create_level1():
 
         <div class="story-part" style="display: none;">
             <p class="story-intro">
-                Ich bin in der Vergangenheit gelandet - in der Werkstatt meines Urgroßvaters.
+                Ich bin in der Vergangenheit gelandet, genauer gesagt in der Werkstatt meines Urgroßvaters.
                 Noch bevor ich die Situation begreifen kann, erkenne ich die Maschine wieder. 
                 Es handelt sich um eine frühere Version der Zeitmaschine aus dem Keller. 
                 Durch unseren Zeitsprung wurde sie jedoch schwer beschädigt. 
@@ -88,9 +84,8 @@ def create_level1():
 
                 Jeder Zeitabschnitt bringt mich der Gegenwart ein Stück näher. Gleichzeitig erfahre ich immer mehr über meinen Urgroßvater. 
                 In jeder Werkstatt, jedem Brief und jeder hinterlassenen Notiz finden wir neue Hinweise auf sein Leben und seine Forschungen. 
-                Zunächst glaube ich, dass er die Zeitmaschine lediglich aus wissenschaftlicher Neugier entwickelt hat. 
-                Doch je mehr wir über seine Vergangenheit herausfinden, desto deutlicher wird, dass hinter seiner Arbeit ein persönlicher Grund steckt.
-                Mein Urgroßvater wollte nicht nur die Zeit erforschen. Er wollte ein Ereignis verhindern, das unsere gesamte Familie beinahe zerstört hätte
+                Zunächst glaube ich, dass er die Zeitmaschine lediglich aus wissenschaftlicher Neugier entwickelt hat, doch je mehr wir über seine Vergangenheit herausfinden, desto deutlicher wird, dass hinter seiner Arbeit ein persönlicher Grund steckt.
+                Mein Urgroßvater wollte nicht nur die Zeit erforschen, er wollte ein Ereignis verhindern, das unsere gesamte Familie beinahe zerstört hätte. 
 
             </p>
             <img src="static/room1/room1c.png" id="story-img">
@@ -108,41 +103,38 @@ def create_level1():
 
     status_diary = [
         """
-        Verwischte Seiten eines Tagebuches, nichts zu lesen.
+        Verwischte Seiten eines Tagebuches, kaum etwas ist etwas zu erkennen.
+        Nur ganz schwach, kann ich zahlen oder symbole festellen. 
+        Was hat das wohl damit aufsich?
         """
     ]
 
     hints = [
-        'Bergmann schrieb 1924. Anzeigen aus späteren Jahren können nicht von ihm stammen.',
-        'Folge den Zeitmarken, bringe die echten Anzeigen in die richtige Reihenfolge.',
-        'Jedes Zeichen wurde um so viele Stellen verschoben, wie das Notfallprotokoll Sprünge nennt. '
-        'Nach Z geht das Alphabet mit 0 bis 9 weiter.',     
-        
+        'In deutschen Texten ist E der mit Abstand häufigste Buchstabe.',
+        'Zähle, wie oft jedes Zeichen vorkommt. Ein Lexikon hilft dabei.',
+        'Der Abstand zwischen dem häufigsten Zeichen und E ist die Verschiebung. Nach Z geht das Alphabet mit 0 bis 9 weiter.',
     ]
-    return {"task_messages": task_messages, "hints": hints, "solution_function": zeitsprung_solution, "data": anzeigen, "story_messages": story_messages, "author": author, "status_timecore":status_timecore, "status_diary": status_diary } 
+    return {"task_messages": task_messages, "hints": hints, "solution_function": level1_solution, "data": data, "story_messages": story_messages, "author": author, "status_timecore": status_timecore, "status_diary": status_diary}
 
 
 ### SOLUTIONS ###
 
-def entschluesseln(wort):
-    ergebnis = ""
-    for z in wort:
-        position = ZEICHEN.index(z)
-        neue_position = (position - VERSCHIEBUNG) % len(ZEICHEN)
-        ergebnis += ZEICHEN[neue_position]
-    return ergebnis
+def level1_solution(geheimtext):
+    zaehler = {}
+    for z in geheimtext:
+        if z != " ":
+            if z in zaehler:
+                zaehler[z] += 1
+            else:
+                zaehler[z] = 1
+
+    haeufigstes = ""
+    for z in zaehler:
+        if haeufigstes == "" or zaehler[z] > zaehler[haeufigstes]:
+            haeufigstes = z
  
-def zeitsprung_solution(anzeigen):
-    echte = []
-    for anzeige in anzeigen:
-        if anzeige.startswith("1924"):
-            echte.append(anzeige)
+    verschiebung = (ZEICHEN.index(haeufigstes) - ZEICHEN.index("E")) % len(ZEICHEN)
  
-    echte.sort()
- 
-    woerter = []
-    for anzeige in echte:
-        geheim = anzeige.split(" | ")[1]
-        woerter.append(entschluesseln(geheim))
- 
-    return woerter[-1]
+    klartext = verschluesseln(geheimtext, -verschiebung)
+
+    return klartext.split(" ")[-1]
