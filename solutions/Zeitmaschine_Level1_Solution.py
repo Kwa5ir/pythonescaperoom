@@ -1,4 +1,4 @@
-def run(geheimtext):
+def run(data):
 zaehler = {}
     for z in geheimtext:
         if z != " ":
