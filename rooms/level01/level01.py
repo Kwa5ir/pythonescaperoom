@@ -125,7 +125,7 @@ NOTFALLPROTOKOLL: 7 SPRÜNGE ERFORDERLICH
         """
     ]
 
-        hints = [
+    hints = [
         'In deutschen Texten ist E der mit Abstand häufigste Buchstabe.',
         'Zähle, wie oft jedes Zeichen vorkommt. Ein Lexikon hilft dabei.',
         'Der Abstand zwischen dem häufigsten Zeichen und E ist die Verschiebung. Nach Z geht das Alphabet mit 0 bis 9 weiter.',
