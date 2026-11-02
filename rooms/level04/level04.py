@@ -25,12 +25,39 @@ def create_level4():
 
     data = gitter
 
+    zeilen = []
+    kopf  = "     1 2 3   4 5 6   7 8 9"
+    trenn = "   +-------+-------+-------+"
+    zeilen.append(kopf)
+    zeilen.append(trenn)
+    for z in range(9):
+        row = data[z]
+        zeile_als_text = ""
+        for s in range(9):
+            if s % 3 == 0:
+                zeile_als_text += "| "
+            zeile_als_text += str(row[s]) + " "
+        zeilen.append(f" {z+1} " + zeile_als_text + "|")
+        if z % 3 == 2:
+            zeilen.append(trenn)
+        
+
+    gitter_html = "<pre>"+"\n".join(zeilen) + "</pre>"
+
     story_messages = [
-        "Platzhalter",
-        '<img src="/static/room4/room04b.png" id="status-img">',
+        "Wieder bist du einen Sprung in der Zeit vorangeschritten. Mittlerweile macht dir das mulmige Gefühl, was es dir",
+        "beschert, nichts mehr aus. Du siehst dich um, neben einem Kalender, der dir verrät, dass du nun im Jahr 1930",
+        "angelangt bist, steht eine riesige Wanduhr. An ihrer Vorderseite sind in einem Quadrat neun Zahnräder mit",
+        "jeweils neun Ziffern darauf zu sehen und es erinnert dich an eine Art 'Sudoku'. Hinter den Zahnrädern kannst du",
+        "ein Geheimfach entdecken. Darin liegt eine Spule, welche du für die Zeitmaschine benötigst.",
+        "<br>",
+        gitter_html,
+        "<br>",
     ]
 
-    task_messages = ["Platzhalter"]
+    task_messages = ["Die Zeilen und Spalten der Zahnräder scheinen einen Fehler zu haben. Finde den Fehler und gib die",
+                     "Position als Liste (zuerst Zeile dann Spalte beginnend bei 1) zurück um das Geheimfach zu öffnen",
+                     "und an die Spule zu gelangen."]
     status_timecore = [
         """
         <img src="/static/timecore/timecoe04.png" id="status-img">
@@ -42,7 +69,9 @@ def create_level4():
         Verwischte Seiten eines Tagebuches, nichts zu lesen.
         """
     ]
-    hints = ["Platzhalter"]
+    hints = ["Jeder Wert darf pro Zeile und Spalte nur einmal vorkommen.",
+             "Das gesuchte Feld ist dasjenige, das gleichzeitig in Zeile und Spalte doppelt vorkommt.",
+             "Mit row.count(wert) kannst du zwar die Zeilen einfach durchlaufen, für die Spalte musst du zuerst aus den einzelnen Zeilen sammeln."]
     
     return {"task_messages": task_messages, "hints": hints, "solution_function": finde_defekt, "data": data, "story_messages": story_messages, "author": author, "status_timecore":status_timecore, "status_diary": status_diary }
 

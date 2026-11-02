@@ -23,16 +23,16 @@ def create_level3():
     ]
     
     story_messages = [
-        "Die Zeitmaschine zeigt das Jahr 1912. Ihr befindet euch in einem verlassenen Bahnhof,",
+        "Die Zeitmaschine zeigt das Jahr 1912. Du befindest dich in einem verlassenen Bahnhof,",
         "welcher zu einem notdürftigen Labor umgebaut wurde.",
-        "Plötzlich fängt die Zeitmaschine an, euch verschiedene Log-Einträge anzuzeigen:",
+        "Plötzlich fängt die Zeitmaschine an, dir verschiedene Log-Einträge anzuzeigen:",
         "_________________________________________________________________________________________________",
         "<br>".join(data),
         "_________________________________________________________________________________________________",
     ]
     
     task_messages = [
-        "Ihr müsst die notwendigen Log-Einträge filtern um an das Lösungswort zu kommen."
+        "Du musst die notwendigen Log-Einträge filtern um an das Lösungswort zu kommen."
     ]
     status_timecore = [
         """
@@ -47,7 +47,7 @@ def create_level3():
     ]
     hints = [
         "Nicht jede Zeile erzählt die Wahrheit.",
-        "Achtet auf das Datum der Einträge."
+        "Achte auf das Datum der Einträge."
     ]
 
 
