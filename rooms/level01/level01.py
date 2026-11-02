@@ -8,10 +8,10 @@ BOTSCHAFT = ("WER DIESE ZEILEN LESEN KANN HAT DEN ERSTEN SCHRITT GESCHAFFT "
              "IN DER WERKSTATT MEINES VATERS DIE STARTSEQUENZ LAUTET 1899")
 
 def verschluesseln(text, verschiebung):
-ergebnis = ""
+    ergebnis = ""
     for z in text:
         if z == " ":
-            ergebnis += " "
+            ergebnis += " "                    # Leerzeichen bleiben stehen
         else:
             position = ZEICHEN.index(z)
             neue_position = (position + verschiebung) % len(ZEICHEN)
