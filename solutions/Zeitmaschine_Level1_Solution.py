@@ -1,22 +1,19 @@
-def entschluesseln(wort):
-    ergebnis = ""
-    for z in wort:
-        position = ZEICHEN.index(z)
-        neue_position = (position - VERSCHIEBUNG) % len(ZEICHEN)
-        ergebnis += ZEICHEN[neue_position]
-    return ergebnis
+def run(data):
+zaehler = {}
+    for z in geheimtext:
+        if z != " ":
+            if z in zaehler:
+                zaehler[z] += 1
+            else:
+                zaehler[z] = 1
+
+    haeufigstes = ""
+    for z in zaehler:
+        if haeufigstes == "" or zaehler[z] > zaehler[haeufigstes]:
+            haeufigstes = z
  
-def prolog_solution(anzeigen):
-    echte = []
-    for anzeige in anzeigen:
-        if anzeige.startswith("1924"):
-            echte.append(anzeige)
+    verschiebung = (ZEICHEN.index(haeufigstes) - ZEICHEN.index("E")) % len(ZEICHEN)
  
-    echte.sort()
- 
-    woerter = []
-    for anzeige in echte:
-        geheim = anzeige.split(" | ")[1]
-        woerter.append(entschluesseln(geheim))
- 
-    return woerter[-1]
+    klartext = verschluesseln(geheimtext, -verschiebung)
+
+    return klartext.split(" ")[-1]

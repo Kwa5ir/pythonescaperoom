@@ -1,7 +1,7 @@
 import random
 from EscapeRoom import EscapeRoom
 
-BILD = "static/room5/labor_1950.png"   # das Laborbild 
+BILD = "static/room5/room5a.png"   # das Wanduhrbild
 NUMMERN = [8, 3, 12]             # die Zahlen aus Zeitstufe 4 
 
 def rueckwaerts(text):
@@ -25,7 +25,7 @@ def create_level5():
             text = f"ZEITANKER: {random.randint(1951, 1999)}" 
         else:
             text = random.choice(falsche_sprueche)
-        funksprueche.append(f"{nr};{rueckwaerts(text)}")        # rückwärts gefunkt
+        funksprueche.append(f"{nr};{rueckwaerts(text)}")
  
     random.shuffle(funksprueche)
  
@@ -102,7 +102,7 @@ def create_level5():
     ]
 
     
-    return {"task_messages": task_messages, "hints": hints, "solution_function": double_solution, "data": secret, "story_messages": story_messages, "author": author, "status_timecore":status_timecore, "status_diary": status_diary }
+    return {"task_messages": task_messages, "hints": hints, "solution_function": png_solution, "data": data, "story_messages": story_messages, "author": author, "status_timecore":status_timecore, "status_diary": status_diary }
 
 
 ### SOLUTIONS ###
