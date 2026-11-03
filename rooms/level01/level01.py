@@ -16,14 +16,20 @@ def verschluesseln(text, verschiebung):
             neue_position = (position + verschiebung) % len(ZEICHEN)
             ergebnis += ZEICHEN[neue_position]
     return ergebnis
+    
 
 
 def create_level1():
     author = "Julia"
+    # Read From File
+    with open("static/diary.txt", "r", encoding="utf-8") as file:
+        status_diary = file.readlines()
+
  
     verschiebung = random.randint(1, 35)
     geheimtext = verschluesseln(BOTSCHAFT, verschiebung)
     data = geheimtext
+
 
 
     task_messages = [
@@ -100,12 +106,9 @@ def create_level1():
         """
     ]
 
-    status_diary = [
-        """
-        Verwischte Seiten eines Tagebuches, kaum etwas ist etwas zu erkennen.
-        Nur ganz schwach, kann ich zahlen oder symbole festellen. 
-        Was hat das wohl damit aufsich?
-        """
+
+    diary =[ "SomeText",
+    
     ]
 
     hints = [
@@ -113,7 +116,8 @@ def create_level1():
         'Zähle, wie oft jedes Zeichen vorkommt. Ein Lexikon hilft dabei.',
         'Der Abstand zwischen dem häufigsten Zeichen und E ist die Verschiebung. Nach Z geht das Alphabet mit 0 bis 9 weiter.',
     ]
-    return {"task_messages": task_messages, "hints": hints, "solution_function": level1_solution, "data": data, "story_messages": story_messages, "author": author, "status_timecore": status_timecore, "status_diary": status_diary}
+
+    return {"task_messages": task_messages, "hints": hints, "solution_function": level1_solution, "data": data, "story_messages": story_messages, "author": author, "status_timecore": status_timecore, "status_diary": status_diary, "diary": diary}
 
 
 ### SOLUTIONS ###

@@ -2,6 +2,8 @@ import random
 
 def create_level4():
     author = "Sebastian"
+    with open("static/diary.txt", "r", encoding="utf-8") as file:
+        status_diary = file.readlines()
     gitter = [
     [3, 7, 5, 1, 9, 8, 4, 6, 2],
     [8, 1, 9, 4, 6, 2, 7, 5, 3],
@@ -64,16 +66,16 @@ def create_level4():
         """
     ]
 
-    status_diary = [
+    diary = [
         """
-        Verwischte Seiten eines Tagebuches, nichts zu lesen.
+        TBD
         """
     ]
     hints = ["Jeder Wert darf pro Zeile und Spalte nur einmal vorkommen.",
              "Das gesuchte Feld ist dasjenige, das gleichzeitig in Zeile und Spalte doppelt vorkommt.",
              "Mit row.count(wert) kannst du zwar die Zeilen einfach durchlaufen, für die Spalte musst du zuerst aus den einzelnen Zeilen sammeln."]
     
-    return {"task_messages": task_messages, "hints": hints, "solution_function": finde_defekt, "data": data, "story_messages": story_messages, "author": author, "status_timecore":status_timecore, "status_diary": status_diary }
+    return {"task_messages": task_messages, "hints": hints, "solution_function": finde_defekt, "data": data, "story_messages": story_messages, "author": author, "status_timecore":status_timecore, "status_diary": status_diary, "diary": diary }
 
 ### SOLUTIONS ###
 

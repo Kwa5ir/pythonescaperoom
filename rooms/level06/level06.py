@@ -8,6 +8,8 @@ def waehle_einen(liste):
 
 def create_level6():
     author = "Peter"
+    with open("static/diary.txt", "r", encoding="utf-8") as file:
+        status_diary = file.readlines()
     print("Level 6 created")
 
     auswahl = [
@@ -57,9 +59,9 @@ def create_level6():
         """
     ]
 
-    status_diary = [
+    diary = [
         """
-        Verwischte Seiten eines Tagebuches, nichts zu lesen.
+        TBD
         """
     ]
     hints = [
@@ -70,7 +72,7 @@ def create_level6():
         
         
     ]
-    return {"task_messages": task_messages, "hints": hints, "solution_function": double_solution, "data": secret, "story_messages": story_messages, "author": author, "status_timecore":status_timecore, "status_diary": status_diary }
+    return {"task_messages": task_messages, "hints": hints, "solution_function": double_solution, "data": secret, "story_messages": story_messages, "author": author, "status_timecore":status_timecore, "status_diary": status_diary, "diary": diary }
 
 
 ### SOLUTIONS ###
