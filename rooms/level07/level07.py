@@ -1,31 +1,30 @@
-import pathlib
-
 ZAHLWOERTER = {"zwei":"2", "drei":"3", "vier":"4", "fünf":"5", "sechs":"6", "sieben":"7", "acht":"8", "neun":"9"}
 
 def create_level7():
     author = "Team HH04"
-    pfad = pathlib.Path(__file__).parent / "tagebuch.txt"
-    with open(pfad, encoding="utf-8") as datei:
-        data = datei.read()
+    with open("static/diary.txt", "r", encoding="utf-8") as file:
+        status_diary = file.readlines()
+    data = "".join(status_diary)
 
     tagebuch_html = "<pre>" + data + "</pre>"
 
     story_messages = [
     "Du hast es geschafft, du bist wieder zurück im Keller deines Urgroßvaters. Der Zeitkern ist wieder vollständig hergestellt.",
-    "Doch irgendetwas hat sich verändert. Du schaust dich um und stellst fest, dass das Zahlenschloss, das zuvor auf",
-    "einen der Tische gelegen hat, nun die Kellertür versperrt.",
+    "Doch irgendetwas hat sich verändert. Du schaust dich um und stellst fest, dass das Zahlenschloss, das zuvor auf einem der Tische gelegen hat, nun die Kellertür versperrt.",
     "_________________________________________________________________________________________________",
     tagebuch_html,
     "_________________________________________________________________________________________________",
     ]
     
     task_messages= [
-    "Schaue dir das Tagebuch deines Urgroßvaters an, vieleicht kannst du diesem entnehmen, wie sich das Schloss",
-    "öffnen lässt.",
+    "Schaue dir das Tagebuch deines Urgroßvaters an, darin steht zu jeder Zeitstufe ein Hinweis auf eine Ziffer des Zahlenschlosses.",
+    "Schreibe eine Funktion wie zuvor <code>run(data)</code>. In <code>data</code> erhälst du den Text des Tagebuchs als String.",
+    "Gib den sechsstelligen Code als String zurück, die Ziffern in der Reihenfolge der Zeitstufen."
     ]
     hints = [
-    "...",
-    "..."
+    "Die Ziffern stehen nicht als Zahl im Text, sondern ausgeschrieben.",
+    "Zerlege den Text mit <code>split()</code> in einzelne Wörter und prüfe jedes Wort.",
+    "Ein Dictionary wie <code>{\"vier\": \"4\",...}</code> hilft dir, ein Zahlwort in eine Ziffer zu übersetzen."
     ]
     status_timecore = [
         """
@@ -33,12 +32,9 @@ def create_level7():
         """
     ]
 
-    status_diary = [
-        """
-        Verwischte Seiten eines Tagebuches, nichts zu lesen.
-        """
-    ]
-    return {"task_messages": task_messages, "hints": hints, "solution_function": found_code, "data": data, "story_messages": story_messages, "author": author, "status_timecore":status_timecore, "status_diary": status_diary }
+    diary = []
+
+    return {"task_messages": task_messages, "hints": hints, "solution_function": found_code, "data": data, "story_messages": story_messages, "author": author, "status_timecore":status_timecore, "status_diary": status_diary, "diary": diary}
 
   
 

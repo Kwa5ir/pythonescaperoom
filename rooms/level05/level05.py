@@ -93,6 +93,7 @@ def create_level5():
         """
         Ich habe entdeckt, dass jeder Sprung einen Teil meiner Erinnerung verändert.
         Wenn du zurückkehren willst, musst du dich an die ursprüngliche Reihenfolge halten.
+        zwei
         """
     ]
  

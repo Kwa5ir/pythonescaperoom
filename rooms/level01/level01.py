@@ -107,7 +107,7 @@ def create_level1():
     ]
 
 
-    diary =[ "SomeText",
+    diary =[ "SomeText sieben",
     
     ]
 

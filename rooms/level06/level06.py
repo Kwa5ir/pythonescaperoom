@@ -61,7 +61,7 @@ def create_level6():
 
     diary = [
         """
-        TBD
+        TBD neun
         """
     ]
     hints = [
