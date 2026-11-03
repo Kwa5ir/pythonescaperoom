@@ -25,12 +25,31 @@ def create_level3():
     ]
     
     story_messages = [
-        "Die Zeitmaschine zeigt das Jahr 1912. Du befindest dich in einem verlassenen Bahnhof,",
-        "welcher zu einem notdürftigen Labor umgebaut wurde.",
-        "Plötzlich fängt die Zeitmaschine an, dir verschiedene Log-Einträge anzuzeigen:",
-        "_________________________________________________________________________________________________",
-        "<br>".join(data),
-        "_________________________________________________________________________________________________",
+        f"""
+        <div class="story-part">
+            <p class="story-intro">
+                Wieder ein heller Lichtblitz, ein anderer Ort eine Andere Zeit.
+                Der Kalender zeigt das Jahr 1912 du befindest dich in einem verlassenen Bahnhof, welche zu einem notdürftigen Labor umgebaut wurde.
+
+            </p>
+            <img src="static/room3/room3a.png" id="story-img">
+        
+            <p class="button-center">
+                <button type="button" class="story-next btn btn-primary">Weiter</button>    
+            </p>
+        </div>
+        <div class="story-part" style="display: none;">
+            <p class="story-intro">
+                Plötzlich fängt die Zeitmaschine an, dir verschiedene Log-Einträge anzuzeigen:
+            </p>
+            <img src="static/room3/log.png" id="story-img">
+            <p>
+_________________________________________________________________________________________________<br>
+{"<br>".join(map(str,data))}
+<br>_________________________________________________________________________________________________
+          </p>
+          </div>
+        """
     ]
     
     task_messages = [
