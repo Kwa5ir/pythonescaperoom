@@ -59,7 +59,7 @@ def erstelle_lochkarte(text, output="static/lochkarten_raetsel.png", cols=80):
     draw.text((70, 48), "ARCHIVKARTE 1924", fill="#493e2b", font=title_font)
     draw.text(
         (70, 95),
-        "Loch = 1   |   Leer = 0   |   Werte je Spalte addieren",
+        " ",
         fill="#493e2b",
         font=text_font,
     )
@@ -114,8 +114,8 @@ def erstelle_lochkarte(text, output="static/lochkarten_raetsel.png", cols=80):
 
     draw.text(
         (70, card_h - 55),
-        "Je Spalte die Werte der gelochten Reihen addieren. "
-        "Die Summe ist ein ASCII-Zeichen.",
+        "Megadodo Verlagsgesellschaft - Ursa Minor Beta."
+        "Copyright 1972",
         fill="#493e2b",
         font=small_font,
     )

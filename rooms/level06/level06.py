@@ -13,10 +13,12 @@ def create_level6():
     print("Level 6 created")
 
     auswahl = [
-        "SJdfsldjh4354lk5",
-        "sdj4h5li",
-        "k35hk345h",
-        "354uh4l6"
+        "Zeit-Zug",
+        "Bird-of-Prey",
+        "Zeitumkehrer",
+        "T.A.R.D.I.S.",
+        "DMC DeLorean",
+        "Telefonzelle"
     ]
     secret = waehle_einen(auswahl)
     erstelle_lochkarte(secret)
@@ -25,7 +27,7 @@ def create_level6():
     task_messages = [
         """
         Du findest eine Lochkarte mit einer Notiz
-        <img src="static/lochkarten_raetsel.png" id="story-img">
+
         """
 
     ]
@@ -33,7 +35,10 @@ def create_level6():
         """
         <div class="story-part">
             <p class="story-intro">
-                TEXT
+                Wieder blitzt es grell auf. Das taube Gefühl in deiner Zunge und deinen Fingerspitzen verschwindet langsam. Noch bevor du die Augen öffnest, hörst du ein tiefes Brummen und das gleichmäßige Surren von Lüftern.
+                Als du schließlich die Augen aufschlägst, brauchst du einen Moment, um dich zurechtzufinden. Du richtest dich auf und blickst dich verwirrt um. Wo bin ich denn jetzt schon wieder gelandet?, fragst du dich.
+                Der Raum sieht ganz anders aus als der Keller, aus dem ihr gerade verschwunden seid. Überall stehen klobige Geräte mit blinkenden Lämpchen. Daneben liegen Lochkarten und breite Lochstreifen, ordentlich gestapelt neben Notizbüchern und Werkzeug. In der Luft hängt der Geruch von Staub, Metall und heißer Elektronik.
+
             </p>
             <img src="static/room6/room6a.png" class="story-img">
         
@@ -44,9 +49,13 @@ def create_level6():
 
         <div class="story-part" style="display: none;">
             <p class="story-intro">
-                Vor dir auf dem Boden liegt der zerbrochene Zeitkern
+                Du suchst den Raum nach einem Hinweis ab. An der Wand entdeckst du einen Kalender. Das Jahr darauf ist deutlich zu erkennen: 1968.
+                „Mist“, murmelst du. „Ein Jahr zu früh für Woodstock – und bis zur Mondlandung dauert’s auch noch.“
+
+                Da fällt dein Blick auf eine Werkbank. Zwischen Kabeln und Messgeräten liegt ein fast vollständiger Zeitkern, Eine Maschine an der Wand sieht der aus dem Keller unheimlich ähnlich sieht. 
+                Daneben steckt eine Lochkarte in einem Lesegerät.
             </p>
-            <img src="static/timecristal.png"  class="story-img">
+            <img src="static/lochkarten_raetsel.png" id="story-img">
             <p class="button-center">
                 <button type="button" class="story-back btn btn-secondary">Zurück</button>
             </p>
@@ -67,8 +76,9 @@ def create_level6():
     hints = [
         'Path static/lochkarten_raetsel.png'
         '<img src="static/lochkarten_notizzettel.png" id="hint-img">',
-        'Lies jede Spalte von oben nach unten.',
+        'Je Spalte die Werte der gelochten Reihen addieren.',
         'Loch = 1, kein Loch = 0.',
+        'Die Summe ist ein ASCII-Zeichen'
         
         
     ]

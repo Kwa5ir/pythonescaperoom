@@ -1,7 +1,7 @@
 from PIL import Image
 import numpy as np
 
-IMAGE_PATH = "lochkarten_raetsel.png"
+IMAGE_PATH = "static/lochkarten_raetsel.png"
 
 CARD_W = 1800
 CARD_H = 760
