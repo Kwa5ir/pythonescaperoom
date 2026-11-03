@@ -41,7 +41,7 @@ def create_level5():
     task_messages = [
         """
         <p>Im Funkzimmer hängt ein Foto des alten Labors. Es zeigt nur eine Wand mit einer Uhr.</p>
-        <img src="static/room5/labor_1950.png" id="task-img">
+        <img src="static/room5/labor_1950.png" id="story-img">
         <p>Auf der Rückseite steht in Bergmanns Handschrift:</p>
         <p><i>
             Was wie ein Bild aussieht, kann auch ein Behälter sein.<br>
