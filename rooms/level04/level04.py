@@ -47,14 +47,31 @@ def create_level4():
     gitter_html = "<pre>"+"\n".join(zeilen) + "</pre>"
 
     story_messages = [
-        "Wieder bist du einen Sprung in der Zeit vorangeschritten. Mittlerweile macht dir das mulmige Gefühl, was es dir",
-        "beschert, nichts mehr aus. Du siehst dich um, neben einem Kalender, der dir verrät, dass du nun im Jahr 1930",
-        "angelangt bist, steht eine riesige Wanduhr. An ihrer Vorderseite sind in einem Quadrat neun Zahnräder mit",
-        "jeweils neun Ziffern darauf zu sehen und es erinnert dich an eine Art 'Sudoku'. Hinter den Zahnrädern kannst du",
-        "ein Geheimfach entdecken. Darin liegt eine Spule, welche du für die Zeitmaschine benötigst.",
-        "<br>",
-        gitter_html,
-        "<br>",
+        f"""
+         <div class="story-part">
+            <p class="story-intro">
+            Wieder bist du einen Sprung in der Zeit vorangeschritten. Mittlerweile macht dir das mulmige Gefühl, was es dir
+            beschert, nichts mehr aus. Du siehst dich um, neben einem Kalender, der dir verrät, dass du nun im Jahr 1930 "angelangt bist, steht eine riesige Wanduhr. 
+           </p>
+           <img src="static/room4/room4a.png" id="story-img">
+           <p class="button-center">
+                <button type="button" class="story-next btn btn-primary">Weiter</button>    
+            </p>
+        </div>
+        
+        <div class="story-part" style="display: none;">
+            <p class="story-intro">
+                An ihrer Vorderseite sind in einem Quadrat neun Zahnräder mit jeweils neun Ziffern darauf zu sehen und es erinnert dich an etwas....
+                an eine Art 'Sudoku'. Hinter den Zahnrädern kannst du ein Geheimfach entdecken. 
+                Darin liegt eine Spule, welche du für die Zeitmaschine benötigst
+            </p>
+            <img src="static/room4/sudoku.jpeg" id="story-img">
+            <p>
+        {gitter_html}
+        </p>
+        </div>
+        <br>
+        """
     ]
 
     task_messages = ["Die Zeilen und Spalten der Zahnräder scheinen einen Fehler zu haben. Finde den Fehler und gib die",
