@@ -11,7 +11,7 @@ def create_level2():
         status_diary = file.readlines()
 
     zufallswerte = []
-    for i in range (30):
+    for i in range (40):
         c = random.randint(5, 95)
         str_c = str(c) + " Hz"
         zufallswerte.append(str_c)
@@ -34,9 +34,29 @@ def create_level2():
         f"""
         <div class="story-part">
             <p class="story-intro">
-                Die Zeitmaschine zeigt das Jahr 1899. Anscheinend bist du, in der Werkstatt eures Urgroßvaters, damals noch ein junger Erfinder, gelandet. 
-               Auf einer Bank liegt sein aufgeschlagenes Messheft. Es handelt sich offenbar um, Frequenzmessungen an der Zeitspule.
-               <img src="static/room2/room2a.png" id="story-img">
+               Der Tischkalender zeigt das Jahr 1899. Anscheinend bist du, in der Werkstatt deines Urgroßvaters, damals noch ein junger Erfinder, gelandet. 
+               Auf dem Tisch liegt sein aufgeschlagenes Messheft. Es handelt sich offenbar um, Frequenzmessungen an der Zeitspule.
+               <img src="static/room2/room2b.png" id="story-img">
+            </p>
+            <p class="button-center">
+                <button type="button" class="story-next btn btn-primary">Weiter</button>    
+                <button type="button" class="story-back btn btn-secondary">Zurück</button>
+            </p>
+        </div>
+        <div class="story-part" style="display: none;">
+            <p class="story-intro">
+            Du blätterst im Messheft. Die Zahlen ergeben für dich keinen Sinn. 
+            Also siehst du dich weiter im Labor um und entdeckst eine Art Eingabefeld für Zahlen.
+            Das Eingabefled akzeptiert nur eine natürliche Zahl.
+
+            Irgendetwas musst du mit den Messwerten anfangen – aber was?
+            Auf der letzten Seite des Messhefts stolperst du über folgenden Eintrag:
+            
+
+            </p>
+            <img src="static/room2/notebook.png" id="story-img">
+            <p class="button-center">
+                <button type="button" class="story-back btn btn-secondary">Zurück</button>
             </p>
         </div>
         <div class="story-part">
@@ -53,11 +73,8 @@ def create_level2():
 
     task_messages = [
         """ 
-        Am Rand der letzten Seite steht eine Notiz:
-        <b>Die Spule läuft nur ruhig, wenn der Messwert größer als 20 und kleiner als 70 ist.
-        Alles andere sind Störungen. Den Durchschnitt der ruhigen Werte in die Spule eingeben.</b>
-        Ihr stellt fest, dass in das Eingabefeld keine Nachkommastellen eingegeben werden können.
-        Es muss sich also um einen abgerundeten Messwert handeln.
+        Ordne die Messwert und ignoriere falsche.
+        
         """
         ]
     status_timecore = [
