@@ -22,8 +22,9 @@ def verschluesseln(text, verschiebung):
 def create_level1():
     author = "Julia"
     # Read From File
-    with open("static/diary.txt", "r", encoding="utf-8") as file:
-        status_diary = file.readlines()
+    status_diary = """Verwischte Seiten eines Tagebuches, kaum etwas ist etwas zu erkennen.
+Nur ganz schwach, kann ich zahlen oder symbole festellen.
+Was hat das wohl damit aufsich?"""
 
  
     verschiebung = random.randint(1, 35)

@@ -8,12 +8,6 @@ from level05.level05 import create_level5
 from level06.level06 import create_level6
 from level07.level07 import create_level7
 
-### Diary Entries
-text = """Verwischte Seiten eines Tagebuches, kaum etwas ist etwas zu erkennen.
-Nur ganz schwach, kann ich zahlen oder symbole festellen.
-Was hat das wohl damit aufsich?"""
-with open("static/diary.txt", "w", encoding="utf-8") as file:
-    file.write(text)
 
 class Zeitmaschine(EscapeRoom):
 
