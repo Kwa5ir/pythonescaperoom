@@ -1,28 +1,35 @@
 import random
+import datetime
 
 def create_level3():
     author = "Sebastian"
     with open("static/diary.txt", "r", encoding="utf-8") as file:
         status_diary = file.readlines()
-    data = [
-    "[17.04.1912] SECRET: E",
+    possible_solutions = ["ZEITKERN", "ZEITACHSE", "ZEITREISE", "ZEITVERSCHIEBUNG", "ZEITMASCHINE"]
+    solution_word = random.choice(possible_solutions)
+    secret_days = sorted(random.sample(range(31,152), len(solution_word)))
+    data = []
+    for day, letter in zip(secret_days, solution_word):
+        date = datetime.date(1912, 1, 1) + datetime.timedelta(days=day)
+        date_text = date.strftime("%d.%m.%Y")
+        log = f"[{date_text}] SECRET: {letter}"
+        data.append(log)
+
+    wrong_logs = [
     "[03.03.1912] INFO: Zeitspule kalibriert",
-    "[21.03.1912] SECRET: T",
     "[09.03.1912] ERROR: SECRET-Modul nicht gefunden",
-    "[24.02.1912] SECRET: E",
     "[19.02.1912] ERROR: Spannung zu niedrig",
-    "[14.02.1912] SECRET: Z",
     "[04.03.1912] DEBUG: Resonanz bei 44 Hz",
-    "[31.05.1912] SECRET: N",
     "[01.03.1912] INFO: DeLorean noch nicht verfügbar",
-    "[27.04.1912] SECRET: R",
     "[07.03.1912] WARN: Gehäuse überhitzt",
-    "[18.03.1912] SECRET: I",
     "[15.05.1912] DEBUG: Protokoll gesichert",
-    "[04.04.1912] SECRET: K",
     "[12.02.1912] INFO: Messreihe abgeschlossen",
     "[03.03.1912] DEBUG: secret: x",
     ]
+
+    data += wrong_logs
+
+    random.shuffle(data)
     
     story_messages = [
         f"""
