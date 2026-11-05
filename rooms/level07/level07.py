@@ -6,7 +6,7 @@ def create_level7():
         status_diary = file.readlines()
     data = "".join(status_diary)
 
-    tagebuch_html = "<pre>" + data + "</pre>"
+    tagebuch_html = '<p class="story-intro" style="font-size: 18px;">' + data + '</p>'
 
     story_messages = [
         f"""
@@ -68,4 +68,5 @@ def found_code(data):
         if word in ZAHLWOERTER:
             code += ZAHLWOERTER[word]
     return code
+
 

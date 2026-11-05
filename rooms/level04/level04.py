@@ -43,8 +43,8 @@ def create_level4():
         if z % 3 == 2:
             zeilen.append(trenn)
         
-
-    gitter_html = "<pre>"+"\n".join(zeilen) + "</pre>"
+     
+    gitter_html = '<p class="story-intro" style="font-size: 18px;">'+"\n".join(zeilen) + "</p>"
 
     story_messages = [
         f"""

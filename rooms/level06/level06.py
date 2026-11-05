@@ -74,7 +74,7 @@ def create_level6():
     ]
 
     diary = [
-        "29. Juli - Der heutige Test endete in einem Rückschlag: Die Spule überhitzte, und das Feld brach zusammen. Trotzdem habe ich einen wichtigen Hinweis entdeckt. Vielleicht muss ich die Feldstärken des Magnetfeldes erneut kalibrieren, bevor ich den nächsten Versuch wage.</br>"
+        "29. Juli - Der heutige Test endete in einem Rückschlag: Die Spule überhitzte, und das Feld brach zusammen. Obwohl ich alles sieben mal geprüft hatte! Trotzdem habe ich einen wichtigen Hinweis entdeckt. Vielleicht muss ich die Feldstärken des Magnetfeldes erneut kalibrieren, bevor ich den nächsten Versuch wage.</br>"
         
     ]
     hints = [
