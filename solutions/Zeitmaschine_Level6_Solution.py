@@ -1,12 +1,11 @@
 from PIL import Image
 import numpy as np
 
-IMAGE_PATH = "lochkarten_raetsel.png"
+IMAGE_PATH = "static/lochkarten_raetsel.png"
 
 CARD_W = 1800
 CARD_H = 760
 
-MESSAGE_LENGTH = 11
 ROWS = 8
 
 CELL_W = 16
@@ -22,8 +21,8 @@ GRID_X = (CARD_W - GRID_W) // 2
 GRID_Y = TOP
 
 
-def run(image_path):
-    image = Image.open(image_path).convert("L")
+def run(data):
+    image = Image.open(data).convert("L")
     pixels = np.asarray(image)
 
     if pixels.shape[1] < CARD_W or pixels.shape[0] < CARD_H:
@@ -33,9 +32,11 @@ def run(image_path):
         )
 
     decoded = []
+    consecutive_empty_cols = 0
 
-    for col in range(MESSAGE_LENGTH):
+    for col in range(COLS):
         value = 0
+        column_has_hole = False
 
         for row in range(ROWS):
             x = GRID_X + col * (CELL_W + COL_GAP)
@@ -48,10 +49,53 @@ def run(image_path):
             # Dunkel = Loch = 1; hell = kein Loch = 0.
             bit = 1 if pixels[center_y, center_x] < 100 else 0
 
+            
+            if bit:
+                column_has_hole = True
             # Die Bits stehen von oben nach unten für 128, 64, ..., 1.
             value += bit * (1 << (ROWS - 1 - row))
 
-        decoded.append(chr(value))
-
+        if not column_has_hole:
+            consecutive_empty_cols += 1
+            if consecutive_empty_cols == 2:
+                break
+        else:
+            consecutive_empty_cols = 0
+            decoded.append(chr(value))
+    
     return "".join(decoded)
     
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+"""
+WmVpdC1adWcgIC0gWnVy/GNrIGluIGRpZSBadWt1bmZ0IDIKQmlyZC1vZi1QcmV5IC0gU3RhciBUcmVrClplaXR1bWtlaHJlciAtIEhhcnJ5IFBvdHRlcgpULkEuUi5ELkkuUy4gLSBEb2N0b3IgV2hvCkRNQyBEZUxvcmVhbiAtIFp1cvxjayBpbiBkaWUgWnVrdW5mdCAKVGVsZWZvbnplbGxlIC0gQmlsbCB1bmQgVEVE
+"""

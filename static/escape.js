@@ -236,7 +236,7 @@ function upload() {
 
 function show_result(result) {
     if (result.correct) {
-        notify("Deine Lösung ist: <b>" + result.solution + "</b>.<br>Juhu, das war <b>richtig</b>!");
+        notify("Deine Lösung ist: <b>" + result.solution + "</b>.<br>Juhu, das war <b>richtig</b>!<br> Neuer Tagebucheintrag verfügbar");
         next_level();
     }
     else {
