@@ -9,6 +9,10 @@ from level06.level06 import create_level6
 from level07.level07 import create_level7
 
 
+text = """"""
+with open("static/diary.txt", "w", encoding="utf-8") as file:
+    file.write(text)
+
 class Zeitmaschine(EscapeRoom):
 
     def __init__(self):
