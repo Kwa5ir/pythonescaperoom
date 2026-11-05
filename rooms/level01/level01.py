@@ -21,9 +21,15 @@ def verschluesseln(text, verschiebung):
 
 def create_level1():
     author = "Julia"
-    with open("static/diary.txt", "r", encoding="utf-8") as file:
-        status_diary = file.readlines()
- 
+    # Read From File
+    status_diary = [
+        """
+        Verwischte Seiten eines Tagebuches, kaum etwas ist etwas zu erkennen.
+        Nur ganz schwach, kann ich zahlen oder symbole festellen.
+        Was hat das wohl damit aufsich?
+        """
+    ]
+         
     verschiebung = random.randint(1, 35)
     geheimtext = verschluesseln(BOTSCHAFT, verschiebung)
     data = geheimtext
@@ -103,7 +109,7 @@ def create_level1():
     ]
 
 
-    diary =[ "3. Januar - Heute habe ich die Spule zum ersten Mal mit Strom versorgt. Drei Lampen flackerten auf, dann war alles wieder dunkel. Immerhin: Das Messgerät hat eine Reaktion aufgezeichnet.",
+    diary =[ "3. Januar - Heute habe ich die Spule zum ersten Mal mit Strom versorgt. Drei Lampen flackerten auf, dann war alles wieder dunkel. Immerhin: Das Messgerät hat eine Reaktion aufgezeichnet.</br>",
     
     ]
 
