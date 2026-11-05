@@ -9,16 +9,35 @@ def create_level7():
     tagebuch_html = "<pre>" + data + "</pre>"
 
     story_messages = [
-    "Du hast es geschafft, du bist wieder zurück im Keller deines Urgroßvaters. Der Zeitkern ist wieder vollständig hergestellt.",
-    "Doch irgendetwas hat sich verändert. Du schaust dich um und stellst fest, dass das Zahlenschloss, das zuvor auf einem der Tische gelegen hat, nun die Kellertür versperrt.",
-    "_________________________________________________________________________________________________",
-    tagebuch_html,
-    "_________________________________________________________________________________________________",
+        f"""
+        <div class="story-part">
+            <p class="story-intro">
+                Du hast es geschafft,du bist wieder im Keller deines Urgroßvaters.
+                Der Zeitkern ist wieder vollständig hergestellt.
+            </p>
+            <img src="static/room7/room7a.png" id="story-img">
+            <p class="button-center">
+                <button type="button" class="story-next btn btn-primary">Weiter</button>
+            </p>
+        </div>
+
+        <div class="story-part" style="display: none;">
+            <p class="story-intro">
+                Doch irgendetwas hat sich verändert. Du schaust dich um und stellst fest, dass das Zahlenschloss,
+                das zuvor auf einem der Tische gelegen hat, nun die Kellertür versperrt.
+                Du schlägst das Tagebuch deines Urgroßvaters auf:
+            </p>
+            {tagebuch_html}
+            <p class="button-center">
+                <button type="button" class="story-back btn btn-secondary">Zurück</button>
+            </p>
+        </div>
+        """
     ]
     
     task_messages= [
     "Schaue dir das Tagebuch deines Urgroßvaters an, darin steht zu jeder Zeitstufe ein Hinweis auf eine Ziffer des Zahlenschlosses.",
-    "Schreibe eine Funktion wie zuvor <code>run(data)</code>. In <code>data</code> erhälst du den Text des Tagebuchs als String.",
+    "Schreibe eine Funktion wie zuvor <code>run(data)</code>. In <code>data</code> erhältst du den Text des Tagebuchs als String.",
     "Gib den sechsstelligen Code als String zurück, die Ziffern in der Reihenfolge der Zeitstufen."
     ]
     hints = [

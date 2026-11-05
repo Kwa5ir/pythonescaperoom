@@ -51,7 +51,7 @@ def create_level4():
          <div class="story-part">
             <p class="story-intro">
             Wieder bist du einen Sprung in der Zeit vorangeschritten. Mittlerweile macht dir das mulmige Gefühl, was es dir
-            beschert, nichts mehr aus. Du siehst dich um, neben einem Kalender, der dir verrät, dass du nun im Jahr 1930 "angelangt bist, steht eine riesige Wanduhr. 
+            beschert, nichts mehr aus. Du siehst dich um, neben einem Kalender, der dir verrät, dass du nun im Jahr 1930 angelangt bist, steht eine riesige Wanduhr. 
            </p>
            <img src="static/room4/room4a.png" id="story-img">
            <p class="button-center">
