@@ -1,7 +1,7 @@
 import random
 
-BILD = "static/room5/room5a.png"   # das Wanduhrbild
-NUMMERN = [8, 3, 12]             # die Zahlen aus Zeitstufe 4 
+BILD = "static/room5/room5a.png" 
+NUMMERN = [8, 3, 12]             
 
 def rueckwaerts(text):
     return text[::-1]
@@ -51,7 +51,7 @@ def create_level5():
         """
         <p>Du erhältst die Bilddatei als <b>Bytes</b>. Hinter dem eigentlichen Bild sind Funksprüche versteckt,
         jeweils im Format <code>Nummer;Text</code>.</p>
-        <p>Nicht jeder Funkspruch stammt von Bergmann. Erinnere dich an die Zahlen aus der Uhrwerk-Kammer.</p>
+        <p>Nicht jeder Funkspruch stammt von Bergmann. Erinnere dich an die Zahlen aus der Uhrwerk Kammer.</p>
         <p>Schreibe eine Funktion, die den <b>fehlenden Zeitanker</b> (eine Jahreszahl) zurückgibt.</p>
         """
     ]

@@ -10,7 +10,7 @@ def verschluesseln(text, verschiebung):
     ergebnis = ""
     for z in text:
         if z == " ":
-            ergebnis += " "                    # Leerzeichen bleiben stehen
+            ergebnis += " "                    
         else:
             position = ZEICHEN.index(z)
             neue_position = (position + verschiebung) % len(ZEICHEN)
@@ -21,23 +21,19 @@ def verschluesseln(text, verschiebung):
 
 def create_level1():
     author = "Julia"
-    # Read From File
     with open("static/diary.txt", "r", encoding="utf-8") as file:
         status_diary = file.readlines()
-
  
     verschiebung = random.randint(1, 35)
     geheimtext = verschluesseln(BOTSCHAFT, verschiebung)
     data = geheimtext
 
 
-
     task_messages = [
 
         """
-        <p>Darunter erscheint die verschlüsselte Nachricht deines Urgroßvaters:</p>
+        <p>Darunter erscheint eine verschlüsselte Nachricht deines Urgroßvaters:</p>
         <pre style="white-space: pre-wrap;">""" + geheimtext + """</pre>
-        <p>Dein Programm bekommt genau diesen Text als <code>data</code>.
         Schreibe eine Funktion, die die Nachricht entschlüsselt und die <b>Jahreszahl der Startsequenz</b> zurückgibt.</p>
         """
     ]
@@ -113,7 +109,7 @@ def create_level1():
 
     hints = [
         'In deutschen Texten ist E der mit Abstand häufigste Buchstabe.',
-        'Zähle, wie oft jedes Zeichen vorkommt. Ein Lexikon hilft dabei.',
+        'Zähle, wie oft jedes Zeichen vorkommt. Ein Lexikon kann helfen.',
         'Der Abstand zwischen dem häufigsten Zeichen und E ist die Verschiebung. Nach Z geht das Alphabet mit 0 bis 9 weiter.',
     ]
 
