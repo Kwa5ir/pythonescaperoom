@@ -85,7 +85,7 @@ def create_level2():
 
     diary = [
         """
-        TBD
+        TBD drei
         """
     ]
     hints = [

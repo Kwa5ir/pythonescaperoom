@@ -85,7 +85,7 @@ def create_level4():
 
     diary = [
         """
-        TBD
+        TBD fünf
         """
     ]
     hints = ["Jeder Wert darf pro Zeile und Spalte nur einmal vorkommen.",
