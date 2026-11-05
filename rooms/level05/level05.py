@@ -40,7 +40,7 @@ def create_level5():
     task_messages = [
         """
         <p>Im Funkzimmer hängt ein Foto des alten Labors. Es zeigt nur eine Wand mit einer Uhr.</p>
-        <img src="static/room5/labor_1950.png" id="story-img">
+        
         <p>Auf der Rückseite steht in Bergmanns Handschrift:</p>
         <p><i>
             Was wie ein Bild aussieht, kann auch ein Behälter sein.<br>
@@ -75,7 +75,7 @@ def create_level5():
                 Das Foto zeigt nur eine Wand mit einer Uhr. Doch die Datei ist viel größer, als sie sein müsste.
                 Irgendetwas ist darin versteckt.
             </p>
-            <img src="static/room5/room5b.png" id="story-img">
+            <img src="static/room5/labor_1950.png" id="story-img">
             <p class="button-center">
                 <button type="button" class="story-back btn btn-secondary">Zurück</button>
             </p>

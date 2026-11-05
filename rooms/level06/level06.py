@@ -43,8 +43,9 @@ def create_level6():
                 Als du schließlich die Augen aufschlägst, brauchst du einen Moment, um dich zurechtzufinden. Du richtest dich auf und blickst dich verwirrt um. Wo bin ich denn jetzt schon wieder gelandet?, fragst du dich.
                 Der Raum sieht ganz anders aus als der Keller, aus dem ihr gerade verschwunden seid. Überall stehen klobige Geräte mit blinkenden Lämpchen. Daneben liegen Lochkarten und breite Lochstreifen, ordentlich gestapelt neben Notizbüchern und Werkzeug. In der Luft hängt der Geruch von Staub, Metall und heißer Elektronik.
 
-            </p>
             <img src="static/room6/room6a.png" class="story-img">
+            </p>
+            
         
             <p class="button-center">
                 <button type="button" class="story-next btn btn-primary">Weiter</button>    
@@ -74,12 +75,12 @@ def create_level6():
 
     diary = [
         """
-        TBD neun
+        29. Juli - Der heutige Test endete in einem Rückschlag: Die Spule überhitzte, und das Feld brach zusammen. Trotzdem habe ich einen wichtigen Hinweis entdeckt. Vielleicht muss ich die Messwerte erst ordnen, bevor ich den nächsten Versuch wage.
         """
     ]
     hints = [
-        'Path static/lochkarten_raetsel.png'
         '<img src="static/lochkarten_notizzettel.png" id="hint-img">',
+        'Path static/lochkarten_raetsel.png',
         'Je Spalte die Werte der gelochten Reihen addieren.',
         'Loch = 1, kein Loch = 0.',
         'Die Summe ist ein ASCII-Zeichen',
