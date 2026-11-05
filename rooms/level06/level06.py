@@ -79,8 +79,8 @@ def create_level6():
         """
     ]
     hints = [
-        'Path static/lochkarten_raetsel.png'
         '<img src="static/lochkarten_notizzettel.png" id="hint-img">',
+        'Path static/lochkarten_raetsel.png',
         'Je Spalte die Werte der gelochten Reihen addieren.',
         'Loch = 1, kein Loch = 0.',
         'Die Summe ist ein ASCII-Zeichen',
