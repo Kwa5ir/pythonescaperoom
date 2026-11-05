@@ -75,7 +75,7 @@ def create_level6():
 
     diary = [
         """
-        TBD neun
+        29. Juli - Der heutige Test endete in einem Rückschlag: Die Spule überhitzte, und das Feld brach zusammen. Trotzdem habe ich einen wichtigen Hinweis entdeckt. Vielleicht muss ich die Messwerte erst ordnen, bevor ich den nächsten Versuch wage.
         """
     ]
     hints = [

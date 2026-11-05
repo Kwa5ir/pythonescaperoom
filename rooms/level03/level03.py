@@ -68,7 +68,7 @@ ________________________________________________________________________________
 
     diary = [
         """
-        TBD zwei
+        19. August Ein kleiner Fortschritt: Zwei Minuten lang blieb das Feld stabil. Ich notierte sieben Messwerte, bevor die Apparatur plötzlich verstummte. Die Ursache ist vermutlich ein Wackelkontakt.
         """
     ]
     hints = [

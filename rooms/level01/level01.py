@@ -107,7 +107,7 @@ def create_level1():
     ]
 
 
-    diary =[ "SomeText sieben",
+    diary =[ "3. Januar - Heute habe ich die Spule zum ersten Mal mit Strom versorgt. Drei Lampen flackerten auf, dann war alles wieder dunkel. Immerhin: Das Messgerät hat eine Reaktion aufgezeichnet.",
     
     ]
 
