@@ -29,7 +29,8 @@ def create_level3():
         <div class="story-part">
             <p class="story-intro">
                 Wieder ein heller Lichtblitz, ein anderer Ort eine Andere Zeit.
-                Der Kalender zeigt das Jahr 1912 du befindest dich in einem verlassenen Bahnhof, welche zu einem notdürftigen Labor umgebaut wurde.
+
+                Der Kalender an der Wand zeigt 1912. Du befindest dich in einem verlassenen Bahnhof, den jemand hastig in ein provisorisches Labor verwandelt hat. Staub liegt auf den Bänken, Kabel winden sich über den Boden, und zwischen alten Fahrplänen stehen seltsame Messgeräte.
 
             </p>
             <img src="static/room3/room3a.png" id="story-img">
@@ -40,14 +41,18 @@ def create_level3():
         </div>
         <div class="story-part" style="display: none;">
             <p class="story-intro">
-                Plötzlich fängt die Zeitmaschine an, dir verschiedene Log-Einträge anzuzeigen:
+                Da erwacht die Zeitmaschine plötzlich zum Leben. Es flackert, ein leises Klicken ertönt – und mehrere Papierstreifen kommen aus den Gerät....
+                Was hat das nur zu bedeuten,
             </p>
             <img src="static/room3/log.png" id="story-img">
             <p>
 _________________________________________________________________________________________________<br>
 {"<br>".join(map(str,data))}
 <br>_________________________________________________________________________________________________
-          </p>
+                          
+            <p class="button-center">
+                <button type="button" class="story-back btn btn-secondary">Zurück</button>
+            </p>
           </div>
         """
     ]

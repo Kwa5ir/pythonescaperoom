@@ -34,8 +34,13 @@ def create_level2():
         f"""
         <div class="story-part">
             <p class="story-intro">
-               Der Tischkalender zeigt das Jahr 1899. Anscheinend bist du, in der Werkstatt deines Urgroßvaters, damals noch ein junger Erfinder, gelandet. 
-               Auf dem Tisch liegt sein aufgeschlagenes Messheft. Es handelt sich offenbar um, Frequenzmessungen an der Zeitspule.
+            Der Zeitsprung endet mit einem dumpfen Knall. Für einen Moment ist alles dunkel. Dann flackert eine Lampe auf.
+
+            Auf dem Tisch steht ein Kalender: 1899. Du bist wieder in der Werkstatt deines Urgroßvaters gelandet – Jahrzehnte bevor er die Zeitmaschine vollendete.
+            Damals war er noch ein junger Erfinder, besessen von einer Idee, die ihrer Zeit weit voraus war.
+
+            Ein aufgeschlagenes Messheft liegt neben der Lampe. Die Seiten sind voller Zahlen, Skizzen und hastig notierter Beobachtungen. 
+            Offenbar hat dein Urgroßvater hier die Frequenz seiner geheimnisvollen Zeitspule gemessen. 
                <img src="static/room2/room2b.png" id="story-img">
             </p>
             <p class="button-center">
@@ -45,14 +50,13 @@ def create_level2():
         </div>
         <div class="story-part" style="display: none;">
             <p class="story-intro">
-            Du blätterst im Messheft. Die Zahlen ergeben für dich keinen Sinn. 
-            Also siehst du dich weiter im Labor um und entdeckst eine Art Eingabefeld für Zahlen.
-            Das Eingabefled akzeptiert nur eine natürliche Zahl.
+            Doch die Werte ergeben für dich zunächst keinen Sinn.
+            Du durchsuchst die Werkstatt nach einem Hinweis. Zwischen Werkzeugen und Kabeln entdeckst du schließlich ein kleines Zahleneingabefeld. 
+            Es nimmt nur eine natürliche Zahl an.
 
-            Irgendetwas musst du mit den Messwerten anfangen – aber was?
-            Auf der letzten Seite des Messhefts stolperst du über folgenden Eintrag:
+            Vielleicht steckt die Lösung in den Messwerten. 
+            Du schlägst die letzte Seite des Hefts auf – und entdeckst dort einen rätselhaften Eintrag:
             
-
             </p>
             <img src="static/room2/notebook.png" id="story-img">
             <p class="button-center">

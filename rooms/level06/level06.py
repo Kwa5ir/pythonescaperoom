@@ -43,8 +43,9 @@ def create_level6():
                 Als du schließlich die Augen aufschlägst, brauchst du einen Moment, um dich zurechtzufinden. Du richtest dich auf und blickst dich verwirrt um. Wo bin ich denn jetzt schon wieder gelandet?, fragst du dich.
                 Der Raum sieht ganz anders aus als der Keller, aus dem ihr gerade verschwunden seid. Überall stehen klobige Geräte mit blinkenden Lämpchen. Daneben liegen Lochkarten und breite Lochstreifen, ordentlich gestapelt neben Notizbüchern und Werkzeug. In der Luft hängt der Geruch von Staub, Metall und heißer Elektronik.
 
-            </p>
             <img src="static/room6/room6a.png" class="story-img">
+            </p>
+            
         
             <p class="button-center">
                 <button type="button" class="story-next btn btn-primary">Weiter</button>    
