@@ -91,9 +91,7 @@ def create_level5():
  
     diary = [
         """
-        Ich habe entdeckt, dass jeder Sprung einen Teil meiner Erinnerung verändert.
-        Wenn du zurückkehren willst, musst du dich an die ursprüngliche Reihenfolge halten.
-        zwei
+10. Juli - Ich habe entdeckt, dass jeder Sprung einen Teil meiner Erinnerung verändert. Wenn du zurückkehren willst, musst du dich an die ursprüngliche Reihenfolge halten.</br>
         """
     ]
  

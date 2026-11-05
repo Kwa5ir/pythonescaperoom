@@ -85,7 +85,7 @@ def create_level4():
 
     diary = [
         """
-        24. November -Der Wackelkontakt ist behoben. Beim nächsten Versuch reagierte die Spule sofort, aber das Zahlenschloss blockierte. Ich habe vier Kombinationen ausprobiert, ohne Erfolg.
+24. November - Der Wackelkontakt ist behoben. Beim nächsten Versuch reagierte die Spule sofort, aber das Zahlenschloss blockierte. Ich habe vier Kombinationen ausprobiert, ohne Erfolg. </br>
         """
     ]
     hints = ["Jeder Wert darf pro Zeile und Spalte nur einmal vorkommen.",
