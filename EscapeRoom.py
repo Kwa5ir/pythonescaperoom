@@ -51,7 +51,6 @@ class EscapeRoom:
         
     def write_diary(self,diary):
         with open("static/diary.txt", "a", encoding="utf-8") as file:
-            print(diary)
             file.write("".join(diary)  + "\n")
 
     def run_code(self, filename, data):
