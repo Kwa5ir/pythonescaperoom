@@ -91,6 +91,7 @@ def create_level2():
         '14.Mai - Ich habe die Kabel neu verbunden und den Versuch wiederholt. Diesmal leuchteten fünf Anzeigen auf. Die Spule summte gleichmäßig – doch nach wenigen Sekunden sprang die Sicherung heraus.</br>'
     ]
     hints = [
+        "Bilde den Mittelwert",
         "Eine Zahl mit Einheit ist für den Rechner erstmal nur Text.",
         "20 und 70 selbst sind keine ruhigen Werte.",
         "Ganzzahlig teilen: // statt /"
