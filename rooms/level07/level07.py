@@ -6,7 +6,7 @@ def create_level7():
         status_diary = file.readlines()
     data = "".join(status_diary)
 
-    tagebuch_html = "<pre>" + data + "</pre>"
+    tagebuch_html = '<p class="story-intro" style="font-size: 18px;">' + data + '</p>'
 
     story_messages = [
         f"""
@@ -23,8 +23,10 @@ def create_level7():
 
         <div class="story-part" style="display: none;">
             <p class="story-intro">
-                Doch irgendetwas hat sich verändert. Du schaust dich um und stellst fest, dass das Zahlenschloss,
-                das zuvor auf einem der Tische gelegen hat, nun die Kellertür versperrt.
+                Dir fällt die Box mit den Zahlenschloss ins Augem, gab es da nicht Auffälligkeiten im den Tagebucheinträgen?
+
+    <img src="static/room0/room0a.png" id="story-img">
+                
                 Du schlägst das Tagebuch deines Urgroßvaters auf:
             </p>
             {tagebuch_html}
@@ -66,4 +68,5 @@ def found_code(data):
         if word in ZAHLWOERTER:
             code += ZAHLWOERTER[word]
     return code
+
 

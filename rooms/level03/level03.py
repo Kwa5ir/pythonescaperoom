@@ -52,10 +52,11 @@ def create_level3():
                 Was hat das nur zu bedeuten,
             </p>
             <img src="static/room3/log.png" id="story-img">
-            <p>
+            <p class="story-intro">
 _________________________________________________________________________________________________<br>
 {"<br>".join(map(str,data))}
 <br>_________________________________________________________________________________________________
+</p>
                           
             <p class="button-center">
                 <button type="button" class="story-back btn btn-secondary">Zurück</button>
@@ -74,9 +75,7 @@ ________________________________________________________________________________
     ]
 
     diary = [
-        """
-19. August - Ein kleiner Fortschritt: Zwei Minuten lang blieb das Feld stabil. Ich notierte sieben Messwerte, bevor die Apparatur plötzlich verstummte. Die Ursache ist vermutlich ein Wackelkontakt.</br>
-        """
+        '19. August - Ein kleiner Fortschritt: Zwei Minuten lang blieb das Feld stabil. Ich notierte sieben Messwerte, bevor die Apparatur plötzlich verstummte. Die Ursache ist vermutlich ein Wackelkontakt.</br>'
     ]
     hints = [
         "Nicht jede Zeile erzählt die Wahrheit.",

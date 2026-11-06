@@ -43,8 +43,8 @@ def create_level4():
         if z % 3 == 2:
             zeilen.append(trenn)
         
-
-    gitter_html = "<pre>"+"\n".join(zeilen) + "</pre>"
+     
+    gitter_html = '<p class="story-intro" style="font-size: 18px;">'+"\n".join(zeilen) + "</p>"
 
     story_messages = [
         f"""
@@ -84,9 +84,8 @@ def create_level4():
     ]
 
     diary = [
-        """
-24. November - Der Wackelkontakt ist behoben. Beim nächsten Versuch reagierte die Spule sofort, aber das Zahlenschloss blockierte. Ich habe vier Kombinationen ausprobiert, ohne Erfolg. </br>
-        """
+        '24. November - Der Wackelkontakt ist behoben. Beim nächsten Versuch reagierte die Spule sofort. Aber irgendwas stimmt nicht, war jemand in meinen Labor? Vier Teile meiner Versuchsanordnung sind an der falschen Position</br>'
+        
     ]
     hints = ["Jeder Wert darf pro Zeile und Spalte nur einmal vorkommen.",
              "Das gesuchte Feld ist dasjenige, das gleichzeitig in Zeile und Spalte doppelt vorkommt.",
