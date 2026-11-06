@@ -75,7 +75,7 @@ ________________________________________________________________________________
     ]
 
     diary = [
-        '19. August - Ein kleiner Fortschritt: Zwei Minuten lang blieb das Feld stabil. Ich notierte sieben Messwerte, bevor die Apparatur plötzlich verstummte. Die Ursache ist vermutlich ein Wackelkontakt.</br>'
+        '19. August - Ein kleiner Fortschritt: 2 Minuten lang blieb das Feld stabil. Ich notierte sieben Messwerte, bevor die Apparatur plötzlich verstummte. Die Ursache ist vermutlich ein Wackelkontakt.</br>'
     ]
     hints = [
         "Nicht jede Zeile erzählt die Wahrheit.",
